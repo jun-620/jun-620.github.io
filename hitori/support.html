@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>サポート | ひとり稽古</title>
+<meta name="description" content="ひとり稽古のサポートとよくある質問です。">
+<style>
+  :root {
+    --bg: #fbfaf7;
+    --text: #1f1d1a;
+    --muted: #5f5a52;
+    --line: #e2ddd3;
+    --box: #f1ede4;
+    --accent: #2f5fa8;
+    --draft: #fff3c4;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #161513;
+      --text: #ece8e0;
+      --muted: #aaa397;
+      --line: #34312c;
+      --box: #22201c;
+      --accent: #8fb3ec;
+      --draft: #3a3214;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", "Meiryo", sans-serif;
+    font-size: 17px;
+    line-height: 1.85;
+    overflow-wrap: anywhere;
+  }
+  main { max-width: 40rem; margin: 0 auto; padding: 32px 16px 48px; }
+  h1 { font-size: 1.6rem; line-height: 1.4; margin: 0 0 4px; }
+  .app { color: var(--muted); margin: 0 0 24px; }
+  h2 {
+    font-size: 1.15rem; line-height: 1.5;
+    margin: 36px 0 8px; padding-top: 20px;
+    border-top: 1px solid var(--line);
+  }
+  p, ul { margin: 0 0 12px; }
+  ul { padding-left: 1.3em; }
+  li { margin-bottom: 4px; }
+  details {
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    padding: 10px 14px;
+    margin: 0 0 10px;
+  }
+  summary { cursor: pointer; font-weight: 700; }
+  details[open] summary { margin-bottom: 8px; }
+  .contact {
+    background: var(--box);
+    border-left: 4px solid var(--accent);
+    border-radius: 8px;
+    padding: 16px;
+  }
+  .draft {
+    background: var(--draft);
+    border-radius: 8px;
+    padding: 12px 16px 4px;
+    margin: 0 0 24px;
+    font-size: 0.94rem;
+  }
+  .note { color: var(--muted); font-size: 0.94rem; }
+  a { color: var(--accent); }
+  footer {
+    margin-top: 40px; padding-top: 16px;
+    border-top: 1px solid var(--line);
+    color: var(--muted); font-size: 0.94rem;
+  }
+  footer p { margin: 0 0 4px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>サポート</h1>
+  <p class="app">ひとり稽古 - AIが相手役のセリフ練習</p>
+
+  <p>台本の PDF を読み込んで自分の役を選ぶと、AI の声が相手役のセリフを読み、ひとりでも掛け合いの稽古ができるアプリです。困ったときは、まず下の「よくある質問」を見てください。</p>
+
+  <h2>よくある質問</h2>
+
+  <details>
+    <summary>台本はどこに保存されますか? 外に送られますか?</summary>
+    <p>台本は、あなたの iPhone の中にだけ保存します。台本の読み取りと、相手役の声を作るときだけ、台本の文を Google の AI(Gemini)に送ります。Google は台本を AI の学習に使いません。くわしくは<a href="privacy.html">プライバシーポリシー</a>に書いています。</p>
+  </details>
+
+  <details>
+    <summary>本番が終わった台本を消したいです</summary>
+    <ul>
+      <li>ホームで、消したい台本の行を左にスワイプし、「消す」を押してください。確認の画面が出たあとで消えます。</li>
+      <li>台本と一緒に、相手役の声・読みの直し・その台本の稽古の記録も、この iPhone から消えます。元には戻せません。</li>
+      <li>はじめから入っている台本、声を作っている最中の台本、読み取りの最中の台本では、「消す」は出ません。</li>
+    </ul>
+  </details>
+
+  <details>
+    <summary>名前の読み方やセリフの文字がまちがっています</summary>
+    <ul>
+      <li>台本の画面か稽古中に、そのセリフを長押ししてください。読み方やセリフの文字を直せます。</li>
+      <li>読みは合っているのに声が崩れるときは、同じ画面の「このセリフの声だけ作り直す」を押してください。</li>
+    </ul>
+  </details>
+
+  <details>
+    <summary>台本の読み取りが止まりました</summary>
+    <ul>
+      <li>読み取りの最中に画面を消すと、一時停止します。アプリに戻ると、続きから読み取ります。</li>
+      <li>「止まりました」と出たときは、もう一度押すと続きから読み取ります。</li>
+      <li>何度やっても止まるときは、下のお問い合わせのフォームから、iPhone の機種と、台本のページ数を書いて送ってください。</li>
+    </ul>
+  </details>
+
+  <details>
+    <summary>紙をスキャンした PDF でも使えますか?</summary>
+    <p>使えます。ただ、文字が画像になっているため、読み間違いが出ることがあります。気づいたら、そのセリフを長押しして直してください。</p>
+  </details>
+
+  <details>
+    <summary>画面を消しても稽古できますか?</summary>
+    <p>できます。画面を消しても相手役の声は続き、イヤホンやロック画面の再生ボタンで進められます。</p>
+  </details>
+
+  <h2>お問い合わせ</h2>
+  <div class="contact">
+    <p><strong><a href="https://docs.google.com/forms/d/e/1FAIpQLScGAmtCONEHuDOGq9WzdxiEIumB_otOJFrBfWiUAYBL2oEaZw/viewform">お問い合わせのフォーム</a></strong></p>
+    <p>次のことを書いてもらえると、調べやすくなります。</p>
+    <ul>
+      <li>iPhone の機種と iOS の版(「設定」→「一般」→「情報」で見られます)</li>
+      <li>何をしたら、どうなったか</li>
+    </ul>
+    <p class="note"><strong>台本の中身は書かないでください。</strong>セリフ・作品名・役名など、台本から分かることは書かないでください。不具合を知らせるときも、「何ページ目の、どんな形のセリフで」のように書いてもらえれば足ります。名前・所属・メールアドレスなど、あなたが分かることも書かないでください。個別にお返事はしませんが、多い質問はこのページの「よくある質問」でお答えします。</p>
+  </div>
+
+  <h2>対象の年齢</h2>
+  <p>このアプリは、18歳以上の方を対象にしています。理由は<a href="privacy.html">プライバシーポリシー</a>の「9. 対象の年齢」に書いています。</p>
+
+  <footer>
+    <p>運営者: jun620</p>
+    <p><a href="privacy.html">プライバシーポリシー</a></p>
+  </footer>
+</main>
+</body>
+</html>
