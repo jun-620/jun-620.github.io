@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>百人一首 下の句テスト プリント(100首・A4で印刷)</title>
+<meta name="description" content="百人一首100首の上の句と決まり字を並べ、下の句を空欄にしたテスト用のプリントです。A4で印刷できます。">
+<link rel="canonical" href="https://jun-620.github.io/hyakunin/print-test.html">
+<meta name="apple-itunes-app" content="app-id=6834567648">
+<meta property="og:title" content="百人一首 下の句テスト プリント(100首・A4で印刷)">
+<meta property="og:description" content="百人一首100首の上の句と決まり字を並べ、下の句を空欄にしたテスト用のプリントです。A4で印刷できます。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://jun-620.github.io/hyakunin/print-test.html">
+<style>
+:root{--navy:#13213D;--red:#D7263D;--sub:#4A5672;--dim:#8A93A8;--line:#E1E4EA;--wash:#F3F5F9}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:var(--navy);font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic","Meiryo",sans-serif;font-size:16px;line-height:1.8;overflow-wrap:anywhere}
+a{color:var(--navy);text-underline-offset:4px}
+.mincho{font-family:"Hiragino Mincho ProN","Yu Mincho","YuMincho","Noto Serif JP",serif}
+.board{background:var(--navy);color:#fff}
+.board .in{max-width:44rem;margin:0 auto;padding:16px 16px}
+.board a{color:#fff;text-decoration:none;font-weight:800;letter-spacing:.04em}
+main{max-width:44rem;margin:0 auto;padding:28px 16px 56px}
+h1{font-size:1.6rem;line-height:1.35;font-weight:800;margin:0 0 12px}
+h2{font-size:1.25rem;line-height:1.4;font-weight:800;margin:48px 0 12px}
+p{margin:0 0 16px}
+.lead{color:var(--sub)}
+.big7{font-size:2.3rem;line-height:1.2;color:var(--red);font-weight:600;letter-spacing:.08em;margin:8px 0 20px;white-space:nowrap}
+.counts{width:100%;border-collapse:collapse;margin:8px 0 8px}
+.counts td{padding:12px 4px;border-bottom:1px solid var(--line)}
+.counts td.n{text-align:right;font-weight:800;font-variant-numeric:tabular-nums;width:5em}
+.counts a{font-weight:700}
+.jump{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 0;padding:0;list-style:none}
+.jump a{display:inline-block;min-height:44px;padding:12px 16px;background:var(--wash);border-radius:8px;text-decoration:none;font-weight:700;font-variant-numeric:tabular-nums}
+.jump a[aria-current]{background:var(--navy);color:#fff}
+.poems{list-style:none;margin:20px 0 0;padding:0}
+.poem{display:grid;grid-template-columns:3.2rem 1fr;column-gap:12px;padding:24px 0}
+.poem+.poem{border-top:1px solid var(--line)}
+.no{font-size:1.9rem;font-weight:800;line-height:1;color:var(--dim);font-variant-numeric:tabular-nums;text-align:right;padding-top:8px}
+.kami{font-size:1.2rem;line-height:1.6}
+.kami b{font-size:1.9rem;font-weight:600;color:var(--red)}
+.kanji{color:var(--sub);font-size:.95rem;margin:2px 0 8px}
+.quick{list-style:none;margin:0 0 20px;padding:0;display:grid;grid-template-columns:1fr 1fr;column-gap:16px}
+.quick li{padding:4px 0;font-variant-numeric:tabular-nums}
+.quick span{display:inline-block;width:2em;color:var(--sub);font-weight:800}
+.quick b{color:var(--red);font-weight:700}
+.goro small{font-weight:400;color:var(--sub)}
+dl{margin:0;display:grid;grid-template-columns:4.5em 1fr;row-gap:4px;font-size:.95rem}
+dt{color:var(--sub)}
+dd{margin:0}
+dd.fuda{font-size:1.1rem}
+.goro{font-weight:800}
+.goro i{font-style:normal;color:var(--red)}
+.who{color:var(--sub);font-size:.88rem;margin-top:8px}
+.app{margin:56px 0 0;padding:24px 20px;background:var(--navy);color:#fff;border-radius:8px}
+.app p{margin:0 0 12px}
+.app .name{font-size:1.15rem;font-weight:800}
+.app a.get{display:inline-block;min-height:48px;padding:12px 20px;background:var(--red);color:#fff;border-radius:8px;font-weight:800;text-decoration:none}
+footer{max-width:44rem;margin:0 auto;padding:16px 16px 40px;color:var(--sub);font-size:.85rem}
+footer a{color:var(--sub)}
+table.sheet{width:100%;border-collapse:collapse;font-size:.92rem}
+.sheet th,.sheet td{border:1px solid #9AA3B5;padding:4px 8px;vertical-align:top}
+.sheet th{background:var(--wash);text-align:left;font-weight:700}
+.sheet td.n{text-align:right;font-variant-numeric:tabular-nums;width:2.6em}
+.sheet b{color:var(--red);font-weight:700}
+.sheet td.blank{height:2.6em;width:46%}
+.printbtn{min-height:48px;padding:12px 20px;font:inherit;font-weight:800;background:var(--navy);color:#fff;border:0;border-radius:8px;cursor:pointer}
+@media print{
+  .board,.app,footer,.noprint,.jump{display:none!important}
+  main{max-width:none;padding:0}
+  body{font-size:10.5pt;line-height:1.5}
+  h1{font-size:14pt;margin:0 0 8px}
+  .sheet{font-size:9.5pt}
+  .sheet tr{break-inside:avoid}
+  .sheet td.blank{height:2.2em}
+  @page{size:A4;margin:12mm}
+}
+</style>
+</head>
+<body>
+<header class="board"><div class="in"><a href="./">百人一首 決まり字ノート</a></div></header>
+<main>
+<h1>百人一首 下の句テスト(100首)</h1>
+<p class="lead">上の句を見て、下の句を書きましょう。紅の文字が決まり字です。答えは「100首の一覧表」にあります。</p>
+<p class="noprint"><button class="printbtn" onclick="print()">印刷する</button> ・ <a href="print.html">100首の一覧表</a></p>
+<table class="sheet"><tr><th>番</th><th>上の句(紅が決まり字)</th><th>下の句(取り札)</th></tr><tr><td class="n">1</td><td class="mincho"><b>あきの</b>たの かりほのいほの とまをあらみ</td><td class="blank"></td></tr><tr><td class="n">2</td><td class="mincho"><b>はるす</b>ぎて なつきにけらし しろたへの</td><td class="blank"></td></tr><tr><td class="n">3</td><td class="mincho"><b>あし</b>びきの やまどりのをの しだりをの</td><td class="blank"></td></tr><tr><td class="n">4</td><td class="mincho"><b>たご</b>のうらに うちいでてみれば しろたへの</td><td class="blank"></td></tr><tr><td class="n">5</td><td class="mincho"><b>おく</b>やまに もみぢふみわけ なくしかの</td><td class="blank"></td></tr><tr><td class="n">6</td><td class="mincho"><b>かさ</b>さぎの わたせるはしに おくしもの</td><td class="blank"></td></tr><tr><td class="n">7</td><td class="mincho"><b>あまの</b>はら ふりさけみれば かすがなる</td><td class="blank"></td></tr><tr><td class="n">8</td><td class="mincho"><b>わがい</b>ほは みやこのたつみ しかぞすむ</td><td class="blank"></td></tr><tr><td class="n">9</td><td class="mincho"><b>はなの</b>いろは うつりにけりな いたづらに</td><td class="blank"></td></tr><tr><td class="n">10</td><td class="mincho"><b>これ</b>やこの ゆくもかへるも わかれては</td><td class="blank"></td></tr><tr><td class="n">11</td><td class="mincho"><b>わたのはら</b> <b>や</b>そしまかけて こぎいでぬと</td><td class="blank"></td></tr><tr><td class="n">12</td><td class="mincho"><b>あまつ</b>かぜ くものかよひぢ ふきとぢよ</td><td class="blank"></td></tr><tr><td class="n">13</td><td class="mincho"><b>つく</b>ばねの みねよりおつる みなのがは</td><td class="blank"></td></tr><tr><td class="n">14</td><td class="mincho"><b>みち</b>のくの しのぶもぢずり たれゆゑに</td><td class="blank"></td></tr><tr><td class="n">15</td><td class="mincho"><b>きみがため</b> <b>は</b>るののにいでて わかなつむ</td><td class="blank"></td></tr><tr><td class="n">16</td><td class="mincho"><b>たち</b>わかれ いなばのやまの みねにおふる</td><td class="blank"></td></tr><tr><td class="n">17</td><td class="mincho"><b>ちは</b>やぶる かみよもきかず たつたがは</td><td class="blank"></td></tr><tr><td class="n">18</td><td class="mincho"><b>す</b>みのえの きしによるなみ よるさへや</td><td class="blank"></td></tr><tr><td class="n">19</td><td class="mincho"><b>なにはが</b>た みじかきあしの ふしのまも</td><td class="blank"></td></tr><tr><td class="n">20</td><td class="mincho"><b>わび</b>ぬれば いまはたおなじ なにはなる</td><td class="blank"></td></tr><tr><td class="n">21</td><td class="mincho"><b>いまこ</b>むと いひしばかりに ながつきの</td><td class="blank"></td></tr><tr><td class="n">22</td><td class="mincho"><b>ふ</b>くからに あきのくさきの しをるれば</td><td class="blank"></td></tr><tr><td class="n">23</td><td class="mincho"><b>つき</b>みれば ちぢにものこそ かなしけれ</td><td class="blank"></td></tr><tr><td class="n">24</td><td class="mincho"><b>この</b>たびは ぬさもとりあへず たむけやま</td><td class="blank"></td></tr><tr><td class="n">25</td><td class="mincho"><b>なにし</b>おはば あふさかやまの さねかづら</td><td class="blank"></td></tr><tr><td class="n">26</td><td class="mincho"><b>をぐ</b>らやま みねのもみぢば こころあらば</td><td class="blank"></td></tr><tr><td class="n">27</td><td class="mincho"><b>みかの</b>はら わきてながるる いづみがは</td><td class="blank"></td></tr><tr><td class="n">28</td><td class="mincho"><b>やまざ</b>とは ふゆぞさびしさ まさりける</td><td class="blank"></td></tr><tr><td class="n">29</td><td class="mincho"><b>こころあ</b>てに をらばやをらむ はつしもの</td><td class="blank"></td></tr><tr><td class="n">30</td><td class="mincho"><b>ありあ</b>けの つれなくみえし わかれより</td><td class="blank"></td></tr><tr><td class="n">31</td><td class="mincho"><b>あさぼらけ</b> <b>あ</b>りあけのつきと みるまでに</td><td class="blank"></td></tr><tr><td class="n">32</td><td class="mincho"><b>やまが</b>はに かぜのかけたる しがらみは</td><td class="blank"></td></tr><tr><td class="n">33</td><td class="mincho"><b>ひさ</b>かたの ひかりのどけき はるのひに</td><td class="blank"></td></tr><tr><td class="n">34</td><td class="mincho"><b>たれ</b>をかも しるひとにせむ たかさごの</td><td class="blank"></td></tr><tr><td class="n">35</td><td class="mincho"><b>ひとは</b>いさ こころもしらず ふるさとは</td><td class="blank"></td></tr><tr><td class="n">36</td><td class="mincho"><b>なつ</b>のよは まだよひながら あけぬるを</td><td class="blank"></td></tr><tr><td class="n">37</td><td class="mincho"><b>しら</b>つゆに かぜのふきしく あきののは</td><td class="blank"></td></tr><tr><td class="n">38</td><td class="mincho"><b>わすら</b>るる みをばおもはず ちかひてし</td><td class="blank"></td></tr><tr><td class="n">39</td><td class="mincho"><b>あさぢ</b>ふの をののしのはら しのぶれど</td><td class="blank"></td></tr><tr><td class="n">40</td><td class="mincho"><b>しの</b>ぶれど いろにいでにけり わがこひは</td><td class="blank"></td></tr><tr><td class="n">41</td><td class="mincho"><b>こひ</b>すてふ わがなはまだき たちにけり</td><td class="blank"></td></tr><tr><td class="n">42</td><td class="mincho"><b>ちぎりき</b>な かたみにそでを しぼりつつ</td><td class="blank"></td></tr><tr><td class="n">43</td><td class="mincho"><b>あひ</b>みての のちのこころに くらぶれば</td><td class="blank"></td></tr><tr><td class="n">44</td><td class="mincho"><b>あふこ</b>との たえてしなくば なかなかに</td><td class="blank"></td></tr><tr><td class="n">45</td><td class="mincho"><b>あはれ</b>とも いふべきひとは おもほえで</td><td class="blank"></td></tr><tr><td class="n">46</td><td class="mincho"><b>ゆら</b>のとを わたるふなびと かぢをたえ</td><td class="blank"></td></tr><tr><td class="n">47</td><td class="mincho"><b>やへ</b>むぐら しげれるやどの さびしきに</td><td class="blank"></td></tr><tr><td class="n">48</td><td class="mincho"><b>かぜを</b>いたみ いはうつなみの おのれのみ</td><td class="blank"></td></tr><tr><td class="n">49</td><td class="mincho"><b>みかき</b>もり ゑじのたくひの よるはもえ</td><td class="blank"></td></tr><tr><td class="n">50</td><td class="mincho"><b>きみがため</b> <b>を</b>しからざりし いのちさへ</td><td class="blank"></td></tr><tr><td class="n">51</td><td class="mincho"><b>かく</b>とだに えやはいぶきの さしもぐさ</td><td class="blank"></td></tr><tr><td class="n">52</td><td class="mincho"><b>あけ</b>ぬれば くるるものとは しりながら</td><td class="blank"></td></tr><tr><td class="n">53</td><td class="mincho"><b>なげき</b>つつ ひとりぬるよの あくるまは</td><td class="blank"></td></tr><tr><td class="n">54</td><td class="mincho"><b>わすれ</b>じの ゆくすゑまでは かたければ</td><td class="blank"></td></tr><tr><td class="n">55</td><td class="mincho"><b>たき</b>のおとは たえてひさしく なりぬれど</td><td class="blank"></td></tr><tr><td class="n">56</td><td class="mincho"><b>あらざ</b>らむ このよのほかの おもひでに</td><td class="blank"></td></tr><tr><td class="n">57</td><td class="mincho"><b>め</b>ぐりあひて みしやそれとも わかぬまに</td><td class="blank"></td></tr><tr><td class="n">58</td><td class="mincho"><b>ありま</b>やま ゐなのささはら かぜふけば</td><td class="blank"></td></tr><tr><td class="n">59</td><td class="mincho"><b>やす</b>らはで ねなましものを さよふけて</td><td class="blank"></td></tr><tr><td class="n">60</td><td class="mincho"><b>おほえ</b>やま いくののみちの とほければ</td><td class="blank"></td></tr><tr><td class="n">61</td><td class="mincho"><b>いに</b>しへの ならのみやこの やへざくら</td><td class="blank"></td></tr><tr><td class="n">62</td><td class="mincho"><b>よを</b>こめて とりのそらねは はかるとも</td><td class="blank"></td></tr><tr><td class="n">63</td><td class="mincho"><b>いまは</b>ただ おもひたえなむ とばかりを</td><td class="blank"></td></tr><tr><td class="n">64</td><td class="mincho"><b>あさぼらけ</b> <b>う</b>ぢのかはぎり たえだえに</td><td class="blank"></td></tr><tr><td class="n">65</td><td class="mincho"><b>うら</b>みわび ほさぬそでだに あるものを</td><td class="blank"></td></tr><tr><td class="n">66</td><td class="mincho"><b>もろ</b>ともに あはれとおもへ やまざくら</td><td class="blank"></td></tr><tr><td class="n">67</td><td class="mincho"><b>はるの</b>よの ゆめばかりなる たまくらに</td><td class="blank"></td></tr><tr><td class="n">68</td><td class="mincho"><b>こころに</b>も あらでうきよに ながらへば</td><td class="blank"></td></tr><tr><td class="n">69</td><td class="mincho"><b>あらし</b>ふく みむろのやまの もみぢばは</td><td class="blank"></td></tr><tr><td class="n">70</td><td class="mincho"><b>さ</b>びしさに やどをたちいでて ながむれば</td><td class="blank"></td></tr><tr><td class="n">71</td><td class="mincho"><b>ゆふ</b>されば かどたのいなば おとづれて</td><td class="blank"></td></tr><tr><td class="n">72</td><td class="mincho"><b>おと</b>にきく たかしのはまの あだなみは</td><td class="blank"></td></tr><tr><td class="n">73</td><td class="mincho"><b>たか</b>さごの をのへのさくら さきにけり</td><td class="blank"></td></tr><tr><td class="n">74</td><td class="mincho"><b>うか</b>りける ひとをはつせの やまおろしよ</td><td class="blank"></td></tr><tr><td class="n">75</td><td class="mincho"><b>ちぎりお</b>きし させもがつゆを いのちにて</td><td class="blank"></td></tr><tr><td class="n">76</td><td class="mincho"><b>わたのはら</b> <b>こ</b>ぎいでてみれば ひさかたの</td><td class="blank"></td></tr><tr><td class="n">77</td><td class="mincho"><b>せ</b>をはやみ いはにせかるる たきがはの</td><td class="blank"></td></tr><tr><td class="n">78</td><td class="mincho"><b>あはぢ</b>しま かよふちどりの なくこゑに</td><td class="blank"></td></tr><tr><td class="n">79</td><td class="mincho"><b>あきか</b>ぜに たなびくくもの たえまより</td><td class="blank"></td></tr><tr><td class="n">80</td><td class="mincho"><b>ながか</b>らむ こころもしらず くろかみの</td><td class="blank"></td></tr><tr><td class="n">81</td><td class="mincho"><b>ほ</b>ととぎす なきつるかたを ながむれば</td><td class="blank"></td></tr><tr><td class="n">82</td><td class="mincho"><b>おも</b>ひわび さてもいのちは あるものを</td><td class="blank"></td></tr><tr><td class="n">83</td><td class="mincho"><b>よのなかよ</b> みちこそなけれ おもひいる</td><td class="blank"></td></tr><tr><td class="n">84</td><td class="mincho"><b>ながら</b>へば またこのごろや しのばれむ</td><td class="blank"></td></tr><tr><td class="n">85</td><td class="mincho"><b>よも</b>すがら ものおもふころは あけやらで</td><td class="blank"></td></tr><tr><td class="n">86</td><td class="mincho"><b>なげけ</b>とて つきやはものを おもはする</td><td class="blank"></td></tr><tr><td class="n">87</td><td class="mincho"><b>む</b>らさめの つゆもまだひぬ まきのはに</td><td class="blank"></td></tr><tr><td class="n">88</td><td class="mincho"><b>なにはえ</b>の あしのかりねの ひとよゆゑ</td><td class="blank"></td></tr><tr><td class="n">89</td><td class="mincho"><b>たま</b>のをよ たえなばたえね ながらへば</td><td class="blank"></td></tr><tr><td class="n">90</td><td class="mincho"><b>みせ</b>ばやな をじまのあまの そでだにも</td><td class="blank"></td></tr><tr><td class="n">91</td><td class="mincho"><b>きり</b>ぎりす なくやしもよの さむしろに</td><td class="blank"></td></tr><tr><td class="n">92</td><td class="mincho"><b>わがそ</b>では しほひにみえぬ おきのいしの</td><td class="blank"></td></tr><tr><td class="n">93</td><td class="mincho"><b>よのなかは</b> つねにもがもな なぎさこぐ</td><td class="blank"></td></tr><tr><td class="n">94</td><td class="mincho"><b>みよ</b>しのの やまのあきかぜ さよふけて</td><td class="blank"></td></tr><tr><td class="n">95</td><td class="mincho"><b>おほけ</b>なく うきよのたみに おほふかな</td><td class="blank"></td></tr><tr><td class="n">96</td><td class="mincho"><b>はなさ</b>そふ あらしのにはの ゆきならで</td><td class="blank"></td></tr><tr><td class="n">97</td><td class="mincho"><b>こぬ</b>ひとを まつほのうらの ゆふなぎに</td><td class="blank"></td></tr><tr><td class="n">98</td><td class="mincho"><b>かぜそ</b>よぐ ならのをがはの ゆふぐれは</td><td class="blank"></td></tr><tr><td class="n">99</td><td class="mincho"><b>ひとも</b>をし ひともうらめし あぢきなく</td><td class="blank"></td></tr><tr><td class="n">100</td><td class="mincho"><b>もも</b>しきや ふるきのきばの しのぶにも</td><td class="blank"></td></tr></table>
+
+<aside class="app">
+<p class="name">百人一首 本番に間に合う暗記(iPhone)</p>
+<p>テストやかるた大会の日を入れると、その日に間に合うように毎日覚える首数を決めます。読み上げを聞いて札を取る練習も、範囲をしぼってできます。無料です。</p>
+<a class="get" href="https://apps.apple.com/jp/app/id6834567648">App Store で見る</a>
+</aside>
+</main>
+<footer>
+<p>決まり字は、今の読み方の音で、ほかの99首と区別できるところまでを数えています(伸ばす音はひとつの音として数えます)。</p>
+<p>このページは、アプリ「百人一首 本番に間に合う暗記」の作者が作っています。 <a href="support.html">お問い合わせ</a> ・ <a href="privacy.html">アプリのプライバシーポリシー</a></p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,608 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>百人一首の二字決まり42首 一覧と覚え方</title>
+<meta name="description" content="百人一首で頭の2文字で決まる二字決まりの42首を、音の順に、似た札との見分け方と覚え方つきでまとめました。">
+<link rel="canonical" href="https://jun-620.github.io/hyakunin/kimari-2.html">
+<meta name="apple-itunes-app" content="app-id=6834567648">
+<meta property="og:title" content="百人一首の二字決まり42首 一覧と覚え方">
+<meta property="og:description" content="百人一首で頭の2文字で決まる二字決まりの42首を、音の順に、似た札との見分け方と覚え方つきでまとめました。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://jun-620.github.io/hyakunin/kimari-2.html">
+<style>
+:root{--navy:#13213D;--red:#D7263D;--sub:#4A5672;--dim:#8A93A8;--line:#E1E4EA;--wash:#F3F5F9}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:var(--navy);font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic","Meiryo",sans-serif;font-size:16px;line-height:1.8;overflow-wrap:anywhere}
+a{color:var(--navy);text-underline-offset:4px}
+.mincho{font-family:"Hiragino Mincho ProN","Yu Mincho","YuMincho","Noto Serif JP",serif}
+.board{background:var(--navy);color:#fff}
+.board .in{max-width:44rem;margin:0 auto;padding:16px 16px}
+.board a{color:#fff;text-decoration:none;font-weight:800;letter-spacing:.04em}
+main{max-width:44rem;margin:0 auto;padding:28px 16px 56px}
+h1{font-size:1.6rem;line-height:1.35;font-weight:800;margin:0 0 12px}
+h2{font-size:1.25rem;line-height:1.4;font-weight:800;margin:48px 0 12px}
+p{margin:0 0 16px}
+.lead{color:var(--sub)}
+.big7{font-size:2.3rem;line-height:1.2;color:var(--red);font-weight:600;letter-spacing:.08em;margin:8px 0 20px;white-space:nowrap}
+.counts{width:100%;border-collapse:collapse;margin:8px 0 8px}
+.counts td{padding:12px 4px;border-bottom:1px solid var(--line)}
+.counts td.n{text-align:right;font-weight:800;font-variant-numeric:tabular-nums;width:5em}
+.counts a{font-weight:700}
+.jump{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 0;padding:0;list-style:none}
+.jump a{display:inline-block;min-height:44px;padding:12px 16px;background:var(--wash);border-radius:8px;text-decoration:none;font-weight:700;font-variant-numeric:tabular-nums}
+.jump a[aria-current]{background:var(--navy);color:#fff}
+.poems{list-style:none;margin:20px 0 0;padding:0}
+.poem{display:grid;grid-template-columns:3.2rem 1fr;column-gap:12px;padding:24px 0}
+.poem+.poem{border-top:1px solid var(--line)}
+.no{font-size:1.9rem;font-weight:800;line-height:1;color:var(--dim);font-variant-numeric:tabular-nums;text-align:right;padding-top:8px}
+.kami{font-size:1.2rem;line-height:1.6}
+.kami b{font-size:1.9rem;font-weight:600;color:var(--red)}
+.kanji{color:var(--sub);font-size:.95rem;margin:2px 0 8px}
+.quick{list-style:none;margin:0 0 20px;padding:0;display:grid;grid-template-columns:1fr 1fr;column-gap:16px}
+.quick li{padding:4px 0;font-variant-numeric:tabular-nums}
+.quick span{display:inline-block;width:2em;color:var(--sub);font-weight:800}
+.quick b{color:var(--red);font-weight:700}
+.goro small{font-weight:400;color:var(--sub)}
+dl{margin:0;display:grid;grid-template-columns:4.5em 1fr;row-gap:4px;font-size:.95rem}
+dt{color:var(--sub)}
+dd{margin:0}
+dd.fuda{font-size:1.1rem}
+.goro{font-weight:800}
+.goro i{font-style:normal;color:var(--red)}
+.who{color:var(--sub);font-size:.88rem;margin-top:8px}
+.app{margin:56px 0 0;padding:24px 20px;background:var(--navy);color:#fff;border-radius:8px}
+.app p{margin:0 0 12px}
+.app .name{font-size:1.15rem;font-weight:800}
+.app a.get{display:inline-block;min-height:48px;padding:12px 20px;background:var(--red);color:#fff;border-radius:8px;font-weight:800;text-decoration:none}
+footer{max-width:44rem;margin:0 auto;padding:16px 16px 40px;color:var(--sub);font-size:.85rem}
+footer a{color:var(--sub)}
+table.sheet{width:100%;border-collapse:collapse;font-size:.92rem}
+.sheet th,.sheet td{border:1px solid #9AA3B5;padding:4px 8px;vertical-align:top}
+.sheet th{background:var(--wash);text-align:left;font-weight:700}
+.sheet td.n{text-align:right;font-variant-numeric:tabular-nums;width:2.6em}
+.sheet b{color:var(--red);font-weight:700}
+.sheet td.blank{height:2.6em;width:46%}
+.printbtn{min-height:48px;padding:12px 20px;font:inherit;font-weight:800;background:var(--navy);color:#fff;border:0;border-radius:8px;cursor:pointer}
+@media print{
+  .board,.app,footer,.noprint,.jump{display:none!important}
+  main{max-width:none;padding:0}
+  body{font-size:10.5pt;line-height:1.5}
+  h1{font-size:14pt;margin:0 0 8px}
+  .sheet{font-size:9.5pt}
+  .sheet tr{break-inside:avoid}
+  .sheet td.blank{height:2.2em}
+  @page{size:A4;margin:12mm}
+}
+</style>
+</head>
+<body>
+<header class="board"><div class="in"><a href="./">百人一首 決まり字ノート</a></div></header>
+<main>
+<h1>二字決まり(42首)</h1>
+<p class="lead">頭の2文字まで聞くと決まる札が42首あります。1文字目までは、ほかの札と同じ音で始まります。「似た札」と見比べて、どこで分かれるかを覚えましょう。</p>
+<p class="lead">この42首の頭の文字: あいうおかきこしたちつなひみもやゆよわを</p>
+<ul class="jump"><li><a href="kimari-1.html">一字決まり</a></li><li><a href="kimari-2.html" aria-current="page">二字決まり</a></li><li><a href="kimari-3.html">三字決まり</a></li><li><a href="kimari-4.html">四字決まり</a></li><li><a href="kimari-5.html">五字決まり</a></li><li><a href="kimari-6.html">六字決まり</a></li></ul>
+<ol class="poems"><li class="poem" id="no43">
+<div class="no">43</div>
+<div>
+<p class="kami mincho"><b>あひ</b>みての のちのこころに くらぶれば</p>
+<p class="kanji mincho">あひ見ての のちの心に くらぶれば / 昔は物を 思はざりけり</p>
+<dl>
+<dt>取り札</dt><dd class="fuda mincho">むかしはものを おもはざりけり</dd>
+<dt>覚え方</dt><dd class="goro"><i>あひ</i> → むか <small>(読み: あい)</small></dd>
+<dt>似た札</dt><dd>あきの(1番)、あし(3番)、あまの(7番)、あまつ(12番)、ありあ(30番)、あさぼらけあ(31番)、あさぢ(39番)、あはれ(45番)、あけ(52番)、あらざ(56番)、ありま(58番)、あさぼらけう(64番)、あらし(69番)、あはぢ(78番)、あきか(79番)</dd>
+</dl>
+<p class="who">権中納言敦忠 ・ 二字決まり</p>
+</div>
+</li><li class="poem" id="no52">
+<div class="no">52</div>
+<div>
+<p class="kami mincho"><b>あけ</b>ぬれば くるるものとは しりながら</p>
+<p class="kanji mincho">明けぬれば 暮るるものとは 知りながら / なほうらめしき 朝ぼらけかな</p>
+<dl>
+<dt>取り札</dt><dd class="fuda mincho">なほうらめしき あさぼらけかな</dd>
+<dt>覚え方</dt><dd class="goro"><i>あけ</i> → なほ</dd>
+<dt>似た札</dt><dd>あきの(1番)、あし(3番)、あまの(7番)、あまつ(12番)、ありあ(30番)、あさぼらけあ(31番)、あさぢ(39番)、あひ(43番)、あはれ(45番)、あらざ(56番)、ありま(58番)、あさぼらけう(64番)、あらし(69番)、あはぢ(78番)、あきか(79番)</dd>
+</dl>
+<p class="who">藤原道信朝臣 ・ 二字決まり</p>
+</div>
+</li><li class="poem" id="no3">
+<div class="no">3</div>
+<div>
+<p class="kami mincho"><b>あし</b>びきの やまどりのをの しだりをの</p>
+<p class="kanji mincho">あしびきの 山鳥の尾の しだり尾の / ながながし夜を ひとりかも寝む</p>
+<dl>
+<dt>取り札</dt><dd class="fuda mincho">ながながしよを ひとりかもねむ</dd>
+<dt>覚え方</dt><dd class="goro"><i>あし</i> → なが</dd>
+<dt>似た札</dt><dd>あきの(1番)、あまの(7番)、あまつ(12番)、ありあ(30番)、あさぼらけあ(31番)、あさぢ(39番)、あひ(43番)、あはれ(45番)、あけ(52番)、あらざ(56番)、ありま(58番)、あさぼらけう(64番)、あらし(69番)、あはぢ(78番)、あきか(79番)</dd>
+</dl>
+<p class="who">柿本人麻呂 ・ 二字決まり</p>
+</div>
+</li><li class="poem" id="no61">
+<div class="no">61</div>
+<div>
+<p class="kami mincho"><b>いに</b>しへの ならのみやこの やへざくら</p>
+<p class="kanji mincho">いにしへの 奈良の都の 八重桜 / けふ九重に にほひぬるかな</p>
+<dl>
+<dt>取り札</dt><dd class="fuda mincho">けふここのへに にほひぬるかな</dd>
+<dt>覚え方</dt><dd class="goro"><i>いに</i> → けふ</dd>
+<dt>似た札</dt><dd>いまこ(21番)、いまは(63番)</dd>
+</dl>
+<p class="who">伊勢大輔 ・ 二字決まり</p>
+</div>
+</li><li class="poem" id="no74">
+<div class="no">74</div>
+<div>
+<p class="kami mincho"><b>うか</b>りける ひとをはつせの やまおろしよ</p>
+<p class="kanji mincho">憂かりける 人を初瀬の 山おろしよ / はげしかれとは 祈らぬものを</p>
+<dl>
+<dt>取り札</dt><dd class="fuda mincho">はげしかれとは いのらぬものを</dd>
+<dt>覚え方</dt><dd class="goro"><i>うか</i> → はげ</dd>
+<dt>似た札</dt><dd>うら(65番)</dd>
+</dl>
+<p class="who">源俊頼朝臣 ・ 二字決まり</p>
+</div>
+</li><li class="poem" id="no65">
+<div class="no">65</div>
+<div>
+<p class="kami mincho"><b>うら</b>みわび ほさぬそでだに あるものを</p>
+<p class="kanji mincho">恨みわび ほさぬ袖だに あるものを / 恋にくちなむ 名こそ惜しけれ</p>
+<dl>
+<dt>取り札</dt><dd class="fuda mincho">こひにくちなむ なこそをしけれ</dd>
+<dt>覚え方</dt><dd class="goro"><i>うら</i> → こひ</dd>
+<dt>似た札</dt><dd>うか(74番)</dd>
+</dl>
+<p class="who">相模 ・ 二字決まり</p>
+</div>
+</li><li class="poem" id="no5">
+<div class="no">5</div>
+<div>
+<p class="kami mincho"><b>おく</b>やまに もみぢふみわけ なくしかの</p>
+<p class="kanji mincho">奥山に もみぢ踏み分け 鳴く鹿の / 声聞く時ぞ 秋は悲しき</p>
+<dl>
+<dt>取り札</dt><dd class="fuda mincho">こゑきくときぞ あきはかなしき</dd>
+<dt>覚え方</dt><dd class="goro"><i>おく</i> → こゑ</dd>
+<dt>似た札</dt><dd>をぐ(26番)、あふこ(44番)、おほえ(60番)、おと(72番)、おも(82番)、おほけ(95番)</dd>
+</dl>
+<p class="who">猿丸大夫 ・ 二字決まり</p>
+</div>
+</li><li class="poem" id="no26">
+<div class="no">26</div>
+<div>
+<p class="kami mincho"><b>をぐ</b>らやま みねのもみぢば こころあらば</p>
+<p class="kanji mincho">小倉山 峰のもみぢ葉 心あらば / 今ひとたびの みゆき待たなむ</p>
+<dl>
+<dt>取り札</dt><dd class="fuda mincho">いまひとたびの みゆきまたなむ</dd>
+<dt>覚え方</dt><dd class="goro"><i>をぐ</i> → いま <small>(読み: おぐ)</small></dd>
+<dt>似た札</dt><dd>おく(5番)、あふこ(44番)、おほえ(60番)、おと(72番)、おも(82番)、おほけ(95番)</dd>
+</dl>
+<p class="who">貞信公 ・ 二字決まり</p>
+</div>
+</li><li class="poem" id="no72">
+<div class="no">72</div>
+<div>
+<p class="kami mincho"><b>おと</b>にきく たかしのはまの あだなみは</p>
+<p class="kanji mincho">音にきく たかしの浜の あだ波は / かけじや袖の ぬれもこそすれ</p>
+<dl>
+<dt>取り札</dt><dd class="fuda mincho">かけじやそでの ぬれもこそすれ</dd>
+<dt>覚え方</dt><dd class="goro"><i>おと</i> → かけ</dd>
+<dt>似た札</dt><dd>おく(5番)、をぐ(26番)、あふこ(44番)、おほえ(60番)、おも(82番)、おほけ(95番)</dd>
+</dl>
+<p class="who">祐子内親王家紀伊 ・ 二字決まり</p>
+</div>
+</li><li class="poem" id="no82">
+<div class="no">82</div>
+<div>
+<p class="kami mincho"><b>おも</b>ひわび さてもいのちは あるものを</p>
+<p class="kanji mincho">思ひわび さてもいのちは あるものを / 憂きにたへぬは 涙なりけり</p>
+<dl>
+<dt>取り札</dt><dd class="fuda mincho">うきにたへぬは なみだなりけり</dd>
+<dt>覚え方</dt><dd class="goro"><i>おも</i> → うき</dd>
+<dt>似た札</dt><dd>おく(5番)、をぐ(26番)、あふこ(44番)、おほえ(60番)、おと(72番)、おほけ(95番)</dd>
+</dl>
+<p class="who">道因法師 ・ 二字決まり</p>
+</div>
+</li><li class="poem" id="no51">
+<div class="no">51</div>
+<div>
+<p class="kami mincho"><b>かく</b>とだに えやはいぶきの さしもぐさ</p>
+<p class="kanji mincho">かくとだに えやはいぶきの さしも草 / さしも知らじな もゆる思ひを</p>
+<dl>
+<dt>取り札</dt><dd class="fuda mincho">さしもしらじな もゆるおもひを</dd>
+<dt>覚え方</dt><dd class="goro"><i>かく</i> → さし</dd>
+<dt>似た札</dt><dd>かさ(6番)、かぜを(48番)、かぜそ(98番)</dd>
+</dl>
+<p class="who">藤原実方朝臣 ・ 二字決まり</p>
+</div>
+</li><li class="poem" id="no6">
+<div class="no">6</div>
+<div>
+<p class="kami mincho"><b>かさ</b>さぎの わたせるはしに おくしもの</p>
+<p class="kanji mincho">かささぎの 渡せる橋に おく霜の / 白きを見れば 夜ぞふけにける</p>
+<dl>
+<dt>取り札</dt><dd class="fuda mincho">しろきをみれば よぞふけにける</dd>
+<dt>覚え方</dt><dd class="goro"><i>かさ</i> → しろ</dd>
+<dt>似た札</dt><dd>かぜを(48番)、かく(51番)、かぜそ(98番)</dd>
+</dl>
+<p class="who">中納言家持 ・ 二字決まり</p>
+</div>
+</li><li class="poem" id="no91">
+<div class="no">91</div>
+<div>
+<p class="kami mincho"><b>きり</b>ぎりす なくやしもよの さむしろに</p>
+<p class="kanji mincho">きりぎりす 鳴くや霜夜の さむしろに / 衣かたしき ひとりかも寝む</p>
+<dl>
+<dt>取り札</dt><dd class="fuda mincho">ころもかたしき ひとりかもねむ</dd>
+<dt>覚え方</dt><dd class="goro"><i>きり</i> → ころ</dd>
+<dt>似た札</dt><dd>きみがためは(15番)、きみがためを(50番)</dd>
+</dl>
+<p class="who">後京極摂政前太政大臣 ・ 二字決まり</p>
+</div>
+</li><li class="poem" id="no41">
+<div class="no">41</div>
+<div>
+<p class="kami mincho"><b>こひ</b>すてふ わがなはまだき たちにけり</p>
+<p class="kanji mincho">恋すてふ わが名はまだき 立ちにけり / 人知れずこそ 思ひ初めしか</p>
+<dl>
+<dt>取り札</dt><dd class="fuda mincho">ひとしれずこそ おもひそめしか</dd>
+<dt>覚え方</dt><dd class="goro"><i>こひ</i> → ひと <small>(読み: こい)</small></dd>
+<dt>似た札</dt><dd>これ(10番)、この(24番)、こころあ(29番)、こころに(68番)、こぬ(97番)</dd>
+</dl>
+<p class="who">壬生忠見 ・ 二字決まり</p>
+</div>
+</li><li class="poem" id="no97">
+<div class="no">97</div>
+<div>
+<p class="kami mincho"><b>こぬ</b>ひとを まつほのうらの ゆふなぎに</p>
+<p class="kanji mincho">こぬ人を まつほの浦の 夕なぎに / 焼くやもしほの 身もこがれつつ</p>
+<dl>
+<dt>取り札</dt><dd class="fuda mincho">やくやもしほの みもこがれつつ</dd>
+<dt>覚え方</dt><dd class="goro"><i>こぬ</i> → やく</dd>
+<dt>似た札</dt><dd>これ(10番)、この(24番)、こころあ(29番)、こひ(41番)、こころに(68番)</dd>
+</dl>
+<p class="who">権中納言定家 ・ 二字決まり</p>
+</div>
+</li><li class="poem" id="no24">
+<div class="no">24</div>
+<div>
+<p class="kami mincho"><b>この</b>たびは ぬさもとりあへず たむけやま</p>
+<p class="kanji mincho">このたびは ぬさもとりあへず 手向山 / 紅葉のにしき 神のまにまに</p>
+<dl>
+<dt>取り札</dt><dd class="fuda mincho">もみぢのにしき かみのまにまに</dd>
+<dt>覚え方</dt><dd class="goro"><i>この</i> → もみ</dd>
+<dt>似た札</dt><dd>これ(10番)、こころあ(29番)、こひ(41番)、こころに(68番)、こぬ(97番)</dd>
+</dl>
+<p class="who">菅家 ・ 二字決まり</p>
+</div>
+</li><li class="poem" id="no10">
+<div class="no">10</div>
+<div>
+<p class="kami mincho"><b>これ</b>やこの ゆくもかへるも わかれては</p>
+<p class="kanji mincho">これやこの 行くも帰るも 別れては / 知るも知らぬも あふ坂の関</p>
+<dl>
+<dt>取り札</dt><dd class="fuda mincho">しるもしらぬも あふさかのせき</dd>
+<dt>覚え方</dt><dd class="goro"><i>これ</i> → しる</dd>
+<dt>似た札</dt><dd>この(24番)、こころあ(29番)、こひ(41番)、こころに(68番)、こぬ(97番)</dd>
+</dl>
+<p class="who">蝉丸 ・ 二字決まり</p>
+</div>
+</li><li class="poem" id="no40">
+<div class="no">40</div>
+<div>
+<p class="kami mincho"><b>しの</b>ぶれど いろにいでにけり わがこひは</p>
+<p class="kanji mincho">しのぶれど 色に出でにけり わが恋は / 物や思ふと 人の問ふまで</p>
+<dl>
+<dt>取り札</dt><dd class="fuda mincho">ものやおもふと ひとのとふまで</dd>
+<dt>覚え方</dt><dd class="goro"><i>しの</i> → もの</dd>
+<dt>似た札</dt><dd>しら(37番)</dd>
+</dl>
+<p class="who">平兼盛 ・ 二字決まり</p>
+</div>
+</li><li class="poem" id="no37">
+<div class="no">37</div>
+<div>
+<p class="kami mincho"><b>しら</b>つゆに かぜのふきしく あきののは</p>
+<p class="kanji mincho">白露に 風の吹きしく 秋の野は / つらぬきとめぬ 玉ぞ散りける</p>
+<dl>
+<dt>取り札</dt><dd class="fuda mincho">つらぬきとめぬ たまぞちりける</dd>
+<dt>覚え方</dt><dd class="goro"><i>しら</i> → つら</dd>
+<dt>似た札</dt><dd>しの(40番)</dd>
+</dl>
+<p class="who">文屋朝康 ・ 二字決まり</p>
+</div>
+</li><li class="poem" id="no73">
+<div class="no">73</div>
+<div>
+<p class="kami mincho"><b>たか</b>さごの をのへのさくら さきにけり</p>
+<p class="kanji mincho">高砂の をのへの桜 咲きにけり / 外山のかすみ 立たずもあらなむ</p>
+<dl>
+<dt>取り札</dt><dd class="fuda mincho">とやまのかすみ たたずもあらなむ</dd>
+<dt>覚え方</dt><dd class="goro"><i>たか</i> → とや</dd>
+<dt>似た札</dt><dd>たご(4番)、たち(16番)、たれ(34番)、たき(55番)、たま(89番)</dd>
+</dl>
+<p class="who">前中納言匡房 ・ 二字決まり</p>
+</div>
+</li><li class="poem" id="no55">
+<div class="no">55</div>
+<div>
+<p class="kami mincho"><b>たき</b>のおとは たえてひさしく なりぬれど</p>
+<p class="kanji mincho">滝の音は 絶えて久しく なりぬれど / 名こそ流れて なほ聞こえけれ</p>
+<dl>
+<dt>取り札</dt><dd class="fuda mincho">なこそながれて なほきこえけれ</dd>
+<dt>覚え方</dt><dd class="goro"><i>たき</i> → なこ</dd>
+<dt>似た札</dt><dd>たご(4番)、たち(16番)、たれ(34番)、たか(73番)、たま(89番)</dd>
+</dl>
+<p class="who">大納言公任 ・ 二字決まり</p>
+</div>
+</li><li class="poem" id="no4">
+<div class="no">4</div>
+<div>
+<p class="kami mincho"><b>たご</b>のうらに うちいでてみれば しろたへの</p>
+<p class="kanji mincho">田子の浦に うち出でて見れば 白妙の / 富士の高嶺に 雪はふりつつ</p>
+<dl>
+<dt>取り札</dt><dd class="fuda mincho">ふじのたかねに ゆきはふりつつ</dd>
+<dt>覚え方</dt><dd class="goro"><i>たご</i> → ふじ</dd>
+<dt>似た札</dt><dd>たち(16番)、たれ(34番)、たき(55番)、たか(73番)、たま(89番)</dd>
+</dl>
+<p class="who">山部赤人 ・ 二字決まり</p>
+</div>
+</li><li class="poem" id="no16">
+<div class="no">16</div>
+<div>
+<p class="kami mincho"><b>たち</b>わかれ いなばのやまの みねにおふる</p>
+<p class="kanji mincho">立ち別れ いなばの山の 峰に生ふる / まつとし聞かば 今帰り来む</p>
+<dl>
+<dt>取り札</dt><dd class="fuda mincho">まつとしきかば いまかへりこむ</dd>
+<dt>覚え方</dt><dd class="goro"><i>たち</i> → まつ</dd>
+<dt>似た札</dt><dd>たご(4番)、たれ(34番)、たき(55番)、たか(73番)、たま(89番)</dd>
+</dl>
+<p class="who">中納言行平 ・ 二字決まり</p>
+</div>
+</li><li class="poem" id="no89">
+<div class="no">89</div>
+<div>
+<p class="kami mincho"><b>たま</b>のをよ たえなばたえね ながらへば</p>
+<p class="kanji mincho">玉のをよ たえなばたえね ながらへば / 忍ぶることの 弱りもぞする</p>
+<dl>
+<dt>取り札</dt><dd class="fuda mincho">しのぶることの よわりもぞする</dd>
+<dt>覚え方</dt><dd class="goro"><i>たま</i> → しの</dd>
+<dt>似た札</dt><dd>たご(4番)、たち(16番)、たれ(34番)、たき(55番)、たか(73番)</dd>
+</dl>
+<p class="who">式子内親王 ・ 二字決まり</p>
+</div>
+</li><li class="poem" id="no34">
+<div class="no">34</div>
+<div>
+<p class="kami mincho"><b>たれ</b>をかも しるひとにせむ たかさごの</p>
+<p class="kanji mincho">誰をかも 知る人にせむ 高砂の / 松も昔の 友ならなくに</p>
+<dl>
+<dt>取り札</dt><dd class="fuda mincho">まつもむかしの ともならなくに</dd>
+<dt>覚え方</dt><dd class="goro"><i>たれ</i> → まつ</dd>
+<dt>似た札</dt><dd>たご(4番)、たち(16番)、たき(55番)、たか(73番)、たま(89番)</dd>
+</dl>
+<p class="who">藤原興風 ・ 二字決まり</p>
+</div>
+</li><li class="poem" id="no17">
+<div class="no">17</div>
+<div>
+<p class="kami mincho"><b>ちは</b>やぶる かみよもきかず たつたがは</p>
+<p class="kanji mincho">ちはやぶる 神代もきかず 竜田川 / からくれなゐに 水くくるとは</p>
+<dl>
+<dt>取り札</dt><dd class="fuda mincho">からくれなゐに みづくくるとは</dd>
+<dt>覚え方</dt><dd class="goro"><i>ちは</i> → から</dd>
+<dt>似た札</dt><dd>ちぎりき(42番)、ちぎりお(75番)</dd>
+</dl>
+<p class="who">在原業平朝臣 ・ 二字決まり</p>
+</div>
+</li><li class="poem" id="no23">
+<div class="no">23</div>
+<div>
+<p class="kami mincho"><b>つき</b>みれば ちぢにものこそ かなしけれ</p>
+<p class="kanji mincho">月みれば 千々に物こそ 悲しけれ / 我が身ひとつの 秋にはあらねど</p>
+<dl>
+<dt>取り札</dt><dd class="fuda mincho">わがみひとつの あきにはあらねど</dd>
+<dt>覚え方</dt><dd class="goro"><i>つき</i> → わが</dd>
+<dt>似た札</dt><dd>つく(13番)</dd>
+</dl>
+<p class="who">大江千里 ・ 二字決まり</p>
+</div>
+</li><li class="poem" id="no13">
+<div class="no">13</div>
+<div>
+<p class="kami mincho"><b>つく</b>ばねの みねよりおつる みなのがは</p>
+<p class="kanji mincho">つくばねの 峰より落つる みなの川 / こひぞつもりて 淵となりぬる</p>
+<dl>
+<dt>取り札</dt><dd class="fuda mincho">こひぞつもりて ふちとなりぬる</dd>
+<dt>覚え方</dt><dd class="goro"><i>つく</i> → こひ</dd>
+<dt>似た札</dt><dd>つき(23番)</dd>
+</dl>
+<p class="who">陽成院 ・ 二字決まり</p>
+</div>
+</li><li class="poem" id="no36">
+<div class="no">36</div>
+<div>
+<p class="kami mincho"><b>なつ</b>のよは まだよひながら あけぬるを</p>
+<p class="kanji mincho">夏の夜は まだ宵ながら 明けぬるを / 雲のいづこに 月やどるらむ</p>
+<dl>
+<dt>取り札</dt><dd class="fuda mincho">くものいづこに つきやどるらむ</dd>
+<dt>覚え方</dt><dd class="goro"><i>なつ</i> → くも</dd>
+<dt>似た札</dt><dd>なにはが(19番)、なにし(25番)、なげき(53番)、ながか(80番)、ながら(84番)、なげけ(86番)、なにはえ(88番)</dd>
+</dl>
+<p class="who">清原深養父 ・ 二字決まり</p>
+</div>
+</li><li class="poem" id="no33">
+<div class="no">33</div>
+<div>
+<p class="kami mincho"><b>ひさ</b>かたの ひかりのどけき はるのひに</p>
+<p class="kanji mincho">ひさかたの 光のどけき 春の日に / しづ心なく 花の散るらむ</p>
+<dl>
+<dt>取り札</dt><dd class="fuda mincho">しづごころなく はなのちるらむ</dd>
+<dt>覚え方</dt><dd class="goro"><i>ひさ</i> → しづ</dd>
+<dt>似た札</dt><dd>ひとは(35番)、ひとも(99番)</dd>
+</dl>
+<p class="who">紀友則 ・ 二字決まり</p>
+</div>
+</li><li class="poem" id="no90">
+<div class="no">90</div>
+<div>
+<p class="kami mincho"><b>みせ</b>ばやな をじまのあまの そでだにも</p>
+<p class="kanji mincho">見せばやな 雄島のあまの 袖だにも / 濡れにぞ濡れし 色は変はらず</p>
+<dl>
+<dt>取り札</dt><dd class="fuda mincho">ぬれにぞぬれし いろはかはらず</dd>
+<dt>覚え方</dt><dd class="goro"><i>みせ</i> → ぬれ</dd>
+<dt>似た札</dt><dd>みち(14番)、みかの(27番)、みかき(49番)、みよ(94番)</dd>
+</dl>
+<p class="who">殷富門院大輔 ・ 二字決まり</p>
+</div>
+</li><li class="poem" id="no14">
+<div class="no">14</div>
+<div>
+<p class="kami mincho"><b>みち</b>のくの しのぶもぢずり たれゆゑに</p>
+<p class="kanji mincho">陸奥の しのぶもぢずり 誰ゆゑに / 乱れそめにし われならなくに</p>
+<dl>
+<dt>取り札</dt><dd class="fuda mincho">みだれそめにし われならなくに</dd>
+<dt>覚え方</dt><dd class="goro"><i>みち</i> → みだ</dd>
+<dt>似た札</dt><dd>みかの(27番)、みかき(49番)、みせ(90番)、みよ(94番)</dd>
+</dl>
+<p class="who">河原左大臣 ・ 二字決まり</p>
+</div>
+</li><li class="poem" id="no94">
+<div class="no">94</div>
+<div>
+<p class="kami mincho"><b>みよ</b>しのの やまのあきかぜ さよふけて</p>
+<p class="kanji mincho">み吉野の 山の秋風 さ夜ふけて / ふるさと寒く 衣うつなり</p>
+<dl>
+<dt>取り札</dt><dd class="fuda mincho">ふるさとさむく ころもうつなり</dd>
+<dt>覚え方</dt><dd class="goro"><i>みよ</i> → ふる</dd>
+<dt>似た札</dt><dd>みち(14番)、みかの(27番)、みかき(49番)、みせ(90番)</dd>
+</dl>
+<p class="who">参議雅経 ・ 二字決まり</p>
+</div>
+</li><li class="poem" id="no100">
+<div class="no">100</div>
+<div>
+<p class="kami mincho"><b>もも</b>しきや ふるきのきばの しのぶにも</p>
+<p class="kanji mincho">百敷や ふるき軒端の しのぶにも / なほあまりある 昔なりけり</p>
+<dl>
+<dt>取り札</dt><dd class="fuda mincho">なほあまりある むかしなりけり</dd>
+<dt>覚え方</dt><dd class="goro"><i>もも</i> → なほ</dd>
+<dt>似た札</dt><dd>もろ(66番)</dd>
+</dl>
+<p class="who">順徳院 ・ 二字決まり</p>
+</div>
+</li><li class="poem" id="no66">
+<div class="no">66</div>
+<div>
+<p class="kami mincho"><b>もろ</b>ともに あはれとおもへ やまざくら</p>
+<p class="kanji mincho">もろともに あはれと思へ 山桜 / 花よりほかに 知る人もなし</p>
+<dl>
+<dt>取り札</dt><dd class="fuda mincho">はなよりほかに しるひともなし</dd>
+<dt>覚え方</dt><dd class="goro"><i>もろ</i> → はな</dd>
+<dt>似た札</dt><dd>もも(100番)</dd>
+</dl>
+<p class="who">前大僧正行尊 ・ 二字決まり</p>
+</div>
+</li><li class="poem" id="no47">
+<div class="no">47</div>
+<div>
+<p class="kami mincho"><b>やへ</b>むぐら しげれるやどの さびしきに</p>
+<p class="kanji mincho">八重むぐら しげれる宿の さびしきに / 人こそ見えね 秋は来にけり</p>
+<dl>
+<dt>取り札</dt><dd class="fuda mincho">ひとこそみえね あきはきにけり</dd>
+<dt>覚え方</dt><dd class="goro"><i>やへ</i> → ひと <small>(読み: やえ)</small></dd>
+<dt>似た札</dt><dd>やまざ(28番)、やまが(32番)、やす(59番)</dd>
+</dl>
+<p class="who">恵慶法師 ・ 二字決まり</p>
+</div>
+</li><li class="poem" id="no59">
+<div class="no">59</div>
+<div>
+<p class="kami mincho"><b>やす</b>らはで ねなましものを さよふけて</p>
+<p class="kanji mincho">やすらはで 寝なましものを さ夜更けて / かたぶくまでの 月を見しかな</p>
+<dl>
+<dt>取り札</dt><dd class="fuda mincho">かたぶくまでの つきをみしかな</dd>
+<dt>覚え方</dt><dd class="goro"><i>やす</i> → かた</dd>
+<dt>似た札</dt><dd>やまざ(28番)、やまが(32番)、やへ(47番)</dd>
+</dl>
+<p class="who">赤染衛門 ・ 二字決まり</p>
+</div>
+</li><li class="poem" id="no71">
+<div class="no">71</div>
+<div>
+<p class="kami mincho"><b>ゆふ</b>されば かどたのいなば おとづれて</p>
+<p class="kanji mincho">夕されば 門田の稲葉 おとづれて / 葦のまろやに 秋風ぞ吹く</p>
+<dl>
+<dt>取り札</dt><dd class="fuda mincho">あしのまろやに あきかぜぞふく</dd>
+<dt>覚え方</dt><dd class="goro"><i>ゆふ</i> → あし <small>(読み: ゆう)</small></dd>
+<dt>似た札</dt><dd>ゆら(46番)</dd>
+</dl>
+<p class="who">大納言経信 ・ 二字決まり</p>
+</div>
+</li><li class="poem" id="no46">
+<div class="no">46</div>
+<div>
+<p class="kami mincho"><b>ゆら</b>のとを わたるふなびと かぢをたえ</p>
+<p class="kanji mincho">由良のとを 渡る舟人 かぢを絶え / ゆくへも知らぬ 恋の道かな</p>
+<dl>
+<dt>取り札</dt><dd class="fuda mincho">ゆくへもしらぬ こひのみちかな</dd>
+<dt>覚え方</dt><dd class="goro"><i>ゆら</i> → ゆく</dd>
+<dt>似た札</dt><dd>ゆふ(71番)</dd>
+</dl>
+<p class="who">曾禰好忠 ・ 二字決まり</p>
+</div>
+</li><li class="poem" id="no62">
+<div class="no">62</div>
+<div>
+<p class="kami mincho"><b>よを</b>こめて とりのそらねは はかるとも</p>
+<p class="kanji mincho">夜をこめて 鳥のそらねは はかるとも / よに逢坂の 関はゆるさじ</p>
+<dl>
+<dt>取り札</dt><dd class="fuda mincho">よにあふさかの せきはゆるさじ</dd>
+<dt>覚え方</dt><dd class="goro"><i>よを</i> → よに <small>(読み: よお)</small></dd>
+<dt>似た札</dt><dd>よのなかよ(83番)、よも(85番)、よのなかは(93番)</dd>
+</dl>
+<p class="who">清少納言 ・ 二字決まり</p>
+</div>
+</li><li class="poem" id="no85">
+<div class="no">85</div>
+<div>
+<p class="kami mincho"><b>よも</b>すがら ものおもふころは あけやらで</p>
+<p class="kanji mincho">夜もすがら 物思ふころは 明けやらで / 閨のひまさへ つれなかりけり</p>
+<dl>
+<dt>取り札</dt><dd class="fuda mincho">ねやのひまさへ つれなかりけり</dd>
+<dt>覚え方</dt><dd class="goro"><i>よも</i> → ねや</dd>
+<dt>似た札</dt><dd>よを(62番)、よのなかよ(83番)、よのなかは(93番)</dd>
+</dl>
+<p class="who">俊恵法師 ・ 二字決まり</p>
+</div>
+</li><li class="poem" id="no20">
+<div class="no">20</div>
+<div>
+<p class="kami mincho"><b>わび</b>ぬれば いまはたおなじ なにはなる</p>
+<p class="kanji mincho">わびぬれば 今はた同じ 難波なる / みをつくしても あはむとぞ思ふ</p>
+<dl>
+<dt>取り札</dt><dd class="fuda mincho">みをつくしても あはむとぞおもふ</dd>
+<dt>覚え方</dt><dd class="goro"><i>わび</i> → みを</dd>
+<dt>似た札</dt><dd>わがい(8番)、わたのはらや(11番)、わすら(38番)、わすれ(54番)、わたのはらこ(76番)、わがそ(92番)</dd>
+</dl>
+<p class="who">元良親王 ・ 二字決まり</p>
+</div>
+</li></ol>
+<h2>ほかの字数・範囲</h2>
+<ul class="jump"><li><a href="kimari-1.html">一字決まり</a></li><li><a href="kimari-2.html" aria-current="page">二字決まり</a></li><li><a href="kimari-3.html">三字決まり</a></li><li><a href="kimari-4.html">四字決まり</a></li><li><a href="kimari-5.html">五字決まり</a></li><li><a href="kimari-6.html">六字決まり</a></li></ul>
+<ul class="jump"><li><a href="range-1-20.html">1〜20番</a></li><li><a href="range-21-40.html">21〜40番</a></li><li><a href="range-41-60.html">41〜60番</a></li><li><a href="range-61-80.html">61〜80番</a></li><li><a href="range-81-100.html">81〜100番</a></li></ul>
+
+<aside class="app">
+<p class="name">百人一首 本番に間に合う暗記(iPhone)</p>
+<p>テストやかるた大会の日を入れると、その日に間に合うように毎日覚える首数を決めます。読み上げを聞いて札を取る練習も、範囲をしぼってできます。無料です。</p>
+<a class="get" href="https://apps.apple.com/jp/app/id6834567648">App Store で見る</a>
+</aside>
+</main>
+<footer>
+<p>決まり字は、今の読み方の音で、ほかの99首と区別できるところまでを数えています(伸ばす音はひとつの音として数えます)。</p>
+<p>このページは、アプリ「百人一首 本番に間に合う暗記」の作者が作っています。 <a href="support.html">お問い合わせ</a> ・ <a href="privacy.html">アプリのプライバシーポリシー</a></p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>百人一首の四字決まり6首 一覧と覚え方</title>
+<meta name="description" content="百人一首で頭の4文字で決まる四字決まりの6首を、音の順に、似た札との見分け方と覚え方つきでまとめました。">
+<link rel="canonical" href="https://jun-620.github.io/hyakunin/kimari-4.html">
+<meta name="apple-itunes-app" content="app-id=6834567648">
+<meta property="og:title" content="百人一首の四字決まり6首 一覧と覚え方">
+<meta property="og:description" content="百人一首で頭の4文字で決まる四字決まりの6首を、音の順に、似た札との見分け方と覚え方つきでまとめました。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://jun-620.github.io/hyakunin/kimari-4.html">
+<style>
+:root{--navy:#13213D;--red:#D7263D;--sub:#4A5672;--dim:#8A93A8;--line:#E1E4EA;--wash:#F3F5F9}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:var(--navy);font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic","Meiryo",sans-serif;font-size:16px;line-height:1.8;overflow-wrap:anywhere}
+a{color:var(--navy);text-underline-offset:4px}
+.mincho{font-family:"Hiragino Mincho ProN","Yu Mincho","YuMincho","Noto Serif JP",serif}
+.board{background:var(--navy);color:#fff}
+.board .in{max-width:44rem;margin:0 auto;padding:16px 16px}
+.board a{color:#fff;text-decoration:none;font-weight:800;letter-spacing:.04em}
+main{max-width:44rem;margin:0 auto;padding:28px 16px 56px}
+h1{font-size:1.6rem;line-height:1.35;font-weight:800;margin:0 0 12px}
+h2{font-size:1.25rem;line-height:1.4;font-weight:800;margin:48px 0 12px}
+p{margin:0 0 16px}
+.lead{color:var(--sub)}
+.big7{font-size:2.3rem;line-height:1.2;color:var(--red);font-weight:600;letter-spacing:.08em;margin:8px 0 20px;white-space:nowrap}
+.counts{width:100%;border-collapse:collapse;margin:8px 0 8px}
+.counts td{padding:12px 4px;border-bottom:1px solid var(--line)}
+.counts td.n{text-align:right;font-weight:800;font-variant-numeric:tabular-nums;width:5em}
+.counts a{font-weight:700}
+.jump{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 0;padding:0;list-style:none}
+.jump a{display:inline-block;min-height:44px;padding:12px 16px;background:var(--wash);border-radius:8px;text-decoration:none;font-weight:700;font-variant-numeric:tabular-nums}
+.jump a[aria-current]{background:var(--navy);color:#fff}
+.poems{list-style:none;margin:20px 0 0;padding:0}
+.poem{display:grid;grid-template-columns:3.2rem 1fr;column-gap:12px;padding:24px 0}
+.poem+.poem{border-top:1px solid var(--line)}
+.no{font-size:1.9rem;font-weight:800;line-height:1;color:var(--dim);font-variant-numeric:tabular-nums;text-align:right;padding-top:8px}
+.kami{font-size:1.2rem;line-height:1.6}
+.kami b{font-size:1.9rem;font-weight:600;color:var(--red)}
+.kanji{color:var(--sub);font-size:.95rem;margin:2px 0 8px}
+.quick{list-style:none;margin:0 0 20px;padding:0;display:grid;grid-template-columns:1fr 1fr;column-gap:16px}
+.quick li{padding:4px 0;font-variant-numeric:tabular-nums}
+.quick span{display:inline-block;width:2em;color:var(--sub);font-weight:800}
+.quick b{color:var(--red);font-weight:700}
+.goro small{font-weight:400;color:var(--sub)}
+dl{margin:0;display:grid;grid-template-columns:4.5em 1fr;row-gap:4px;font-size:.95rem}
+dt{color:var(--sub)}
+dd{margin:0}
+dd.fuda{font-size:1.1rem}
+.goro{font-weight:800}
+.goro i{font-style:normal;color:var(--red)}
+.who{color:var(--sub);font-size:.88rem;margin-top:8px}
+.app{margin:56px 0 0;padding:24px 20px;background:var(--navy);color:#fff;border-radius:8px}
+.app p{margin:0 0 12px}
+.app .name{font-size:1.15rem;font-weight:800}
+.app a.get{display:inline-block;min-height:48px;padding:12px 20px;background:var(--red);color:#fff;border-radius:8px;font-weight:800;text-decoration:none}
+footer{max-width:44rem;margin:0 auto;padding:16px 16px 40px;color:var(--sub);font-size:.85rem}
+footer a{color:var(--sub)}
+table.sheet{width:100%;border-collapse:collapse;font-size:.92rem}
+.sheet th,.sheet td{border:1px solid #9AA3B5;padding:4px 8px;vertical-align:top}
+.sheet th{background:var(--wash);text-align:left;font-weight:700}
+.sheet td.n{text-align:right;font-variant-numeric:tabular-nums;width:2.6em}
+.sheet b{color:var(--red);font-weight:700}
+.sheet td.blank{height:2.6em;width:46%}
+.printbtn{min-height:48px;padding:12px 20px;font:inherit;font-weight:800;background:var(--navy);color:#fff;border:0;border-radius:8px;cursor:pointer}
+@media print{
+  .board,.app,footer,.noprint,.jump{display:none!important}
+  main{max-width:none;padding:0}
+  body{font-size:10.5pt;line-height:1.5}
+  h1{font-size:14pt;margin:0 0 8px}
+  .sheet{font-size:9.5pt}
+  .sheet tr{break-inside:avoid}
+  .sheet td.blank{height:2.2em}
+  @page{size:A4;margin:12mm}
+}
+</style>
+</head>
+<body>
+<header class="board"><div class="in"><a href="./">百人一首 決まり字ノート</a></div></header>
+<main>
+<h1>四字決まり(6首)</h1>
+<p class="lead">頭の4文字まで聞くと決まる札が6首あります。3文字目までは、ほかの札と同じ音で始まります。「似た札」と見比べて、どこで分かれるかを覚えましょう。</p>
+<p class="lead">この6首の頭の文字: こちな</p>
+<ul class="jump"><li><a href="kimari-1.html">一字決まり</a></li><li><a href="kimari-2.html">二字決まり</a></li><li><a href="kimari-3.html">三字決まり</a></li><li><a href="kimari-4.html" aria-current="page">四字決まり</a></li><li><a href="kimari-5.html">五字決まり</a></li><li><a href="kimari-6.html">六字決まり</a></li></ul>
+<ol class="poems"><li class="poem" id="no29">
+<div class="no">29</div>
+<div>
+<p class="kami mincho"><b>こころあ</b>てに をらばやをらむ はつしもの</p>
+<p class="kanji mincho">心あてに 折らばや折らむ 初霜の / おきまどはせる 白菊の花</p>
+<dl>
+<dt>取り札</dt><dd class="fuda mincho">おきまどはせる しらぎくのはな</dd>
+<dt>覚え方</dt><dd class="goro"><i>こころあ</i> → おき</dd>
+<dt>似た札</dt><dd>こころに(68番)</dd>
+</dl>
+<p class="who">凡河内躬恒 ・ 四字決まり</p>
+</div>
+</li><li class="poem" id="no68">
+<div class="no">68</div>
+<div>
+<p class="kami mincho"><b>こころに</b>も あらでうきよに ながらへば</p>
+<p class="kanji mincho">心にも あらでうき世に ながらへば / 恋しかるべき 夜半の月かな</p>
+<dl>
+<dt>取り札</dt><dd class="fuda mincho">こひしかるべき よはのつきかな</dd>
+<dt>覚え方</dt><dd class="goro"><i>こころに</i> → こひ</dd>
+<dt>似た札</dt><dd>こころあ(29番)</dd>
+</dl>
+<p class="who">三条院 ・ 四字決まり</p>
+</div>
+</li><li class="poem" id="no75">
+<div class="no">75</div>
+<div>
+<p class="kami mincho"><b>ちぎりお</b>きし させもがつゆを いのちにて</p>
+<p class="kanji mincho">契りおきし させもが露を いのちにて / あはれ今年の 秋もいぬめり</p>
+<dl>
+<dt>取り札</dt><dd class="fuda mincho">あはれことしの あきもいぬめり</dd>
+<dt>覚え方</dt><dd class="goro"><i>ちぎりお</i> → あは</dd>
+<dt>似た札</dt><dd>ちぎりき(42番)</dd>
+</dl>
+<p class="who">藤原基俊 ・ 四字決まり</p>
+</div>
+</li><li class="poem" id="no42">
+<div class="no">42</div>
+<div>
+<p class="kami mincho"><b>ちぎりき</b>な かたみにそでを しぼりつつ</p>
+<p class="kanji mincho">契りきな かたみに袖を しぼりつつ / 末の松山 波越さじとは</p>
+<dl>
+<dt>取り札</dt><dd class="fuda mincho">すゑのまつやま なみこさじとは</dd>
+<dt>覚え方</dt><dd class="goro"><i>ちぎりき</i> → すゑ</dd>
+<dt>似た札</dt><dd>ちぎりお(75番)</dd>
+</dl>
+<p class="who">清原元輔 ・ 四字決まり</p>
+</div>
+</li><li class="poem" id="no88">
+<div class="no">88</div>
+<div>
+<p class="kami mincho"><b>なにはえ</b>の あしのかりねの ひとよゆゑ</p>
+<p class="kanji mincho">難波江の 葦のかりねの ひとよゆゑ / みをつくしてや 恋ひわたるべき</p>
+<dl>
+<dt>取り札</dt><dd class="fuda mincho">みをつくしてや こひわたるべき</dd>
+<dt>覚え方</dt><dd class="goro"><i>なにはえ</i> → みを <small>(読み: なにわえ)</small></dd>
+<dt>似た札</dt><dd>なにはが(19番)</dd>
+</dl>
+<p class="who">皇嘉門院別当 ・ 四字決まり</p>
+</div>
+</li><li class="poem" id="no19">
+<div class="no">19</div>
+<div>
+<p class="kami mincho"><b>なにはが</b>た みじかきあしの ふしのまも</p>
+<p class="kanji mincho">難波潟 みじかき葦の ふしの間も / あはでこの世を 過ぐしてよとや</p>
+<dl>
+<dt>取り札</dt><dd class="fuda mincho">あはでこのよを すぐしてよとや</dd>
+<dt>覚え方</dt><dd class="goro"><i>なにはが</i> → あは <small>(読み: なにわが)</small></dd>
+<dt>似た札</dt><dd>なにはえ(88番)</dd>
+</dl>
+<p class="who">伊勢 ・ 四字決まり</p>
+</div>
+</li></ol>
+<h2>ほかの字数・範囲</h2>
+<ul class="jump"><li><a href="kimari-1.html">一字決まり</a></li><li><a href="kimari-2.html">二字決まり</a></li><li><a href="kimari-3.html">三字決まり</a></li><li><a href="kimari-4.html" aria-current="page">四字決まり</a></li><li><a href="kimari-5.html">五字決まり</a></li><li><a href="kimari-6.html">六字決まり</a></li></ul>
+<ul class="jump"><li><a href="range-1-20.html">1〜20番</a></li><li><a href="range-21-40.html">21〜40番</a></li><li><a href="range-41-60.html">41〜60番</a></li><li><a href="range-61-80.html">61〜80番</a></li><li><a href="range-81-100.html">81〜100番</a></li></ul>
+
+<aside class="app">
+<p class="name">百人一首 本番に間に合う暗記(iPhone)</p>
+<p>テストやかるた大会の日を入れると、その日に間に合うように毎日覚える首数を決めます。読み上げを聞いて札を取る練習も、範囲をしぼってできます。無料です。</p>
+<a class="get" href="https://apps.apple.com/jp/app/id6834567648">App Store で見る</a>
+</aside>
+</main>
+<footer>
+<p>決まり字は、今の読み方の音で、ほかの99首と区別できるところまでを数えています(伸ばす音はひとつの音として数えます)。</p>
+<p>このページは、アプリ「百人一首 本番に間に合う暗記」の作者が作っています。 <a href="support.html">お問い合わせ</a> ・ <a href="privacy.html">アプリのプライバシーポリシー</a></p>
+</footer>
+</body>
+</html>
