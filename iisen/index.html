@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>お正月・親戚の集まりで大人数で遊べるゲーム｜道具なし・スマホ1台の「いいセン」</title>
+<meta name="description" content="お正月に親戚が集まったら。道具なし、スマホ1台を回して3〜8人で遊べるパーティーゲーム「いいセン」。出題役のひとことヒントから正解の位置を当てて、一斉にめくって盛り上がります。iPhone 用・無料。">
+<link rel="canonical" href="https://jun-620.github.io/iisen/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="お正月・親戚の集まりで大人数で遊べるゲーム「いいセン」">
+<meta property="og:description" content="道具なし、スマホ1台を回して3〜8人で。出題役のひとことヒントから、正解の位置をみんなで当てるパーティーゲームです。">
+<meta property="og:url" content="https://jun-620.github.io/iisen/">
+<meta property="og:image" content="https://jun-620.github.io/iisen/img/revealed.jpg">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="img/icon.png">
+<link rel="apple-touch-icon" href="img/icon.png">
+<style>
+  /* 見た目の決まりは projects/sense-game/design.md の「5. Google 向けの紹介ページ」 */
+  :root {
+    color-scheme: light;
+    --shu: #C8361F;       /* 朱。アイコンの地。上の帯だけ */
+    --wood: #ECD6B0;      /* 白木の地 */
+    --grain: #E3C99E;     /* 木目 */
+    --rim: #D2B07E;       /* はめ込んだ板の木の縁 */
+    --dent: #DDBA88;      /* くぼみ */
+    --ink: #2E2116;       /* 文字 */
+    --sub: #5B4630;       /* 小さい文字 */
+    --choco: #4A2C14;     /* いちばんのボタン */
+    --choco-edge: #24140A;
+    --groove: #5B3818;    /* 溝 */
+    --flag: #F4B400;      /* 山吹。正解の旗だけ */
+    --flag-edge: #2A1C10;
+    --star: #B8892B;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    color: var(--ink);
+    background-color: var(--wood);
+    background-image:
+      repeating-linear-gradient(90deg, transparent 0 22px, var(--grain) 22px 24px, transparent 24px 41px, rgba(227,201,158,.55) 41px 42px, transparent 42px 57px);
+    font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", "Meiryo", sans-serif;
+    font-size: 17px;
+    line-height: 1.85;
+    overflow-wrap: anywhere;
+  }
+  a { color: var(--ink); text-underline-offset: 4px; }
+  img { display: block; max-width: 100%; height: auto; }
+
+  /* 上の朱の帯 */
+  .band { background: var(--shu); color: #fff; }
+  .band .in { max-width: 46rem; margin: 0 auto; padding: 12px 16px; display: flex; align-items: center; gap: 12px; }
+  .band img { width: 40px; height: 40px; border-radius: 10px; }
+  .band b { font-size: 1.15rem; font-weight: 700; letter-spacing: .06em; }
+
+  main { max-width: 46rem; margin: 0 auto; padding: 24px 16px 40px; }
+
+  /* はめ込んだ白い板(読む物) */
+  .board {
+    background: #fff;
+    border: 6px solid var(--rim);
+    border-radius: 22px;
+    box-shadow: inset 0 3px 0 rgba(0,0,0,.06);
+    padding: 24px 20px;
+  }
+
+  /* いちばん上 */
+  .hero { display: grid; grid-template-columns: 1fr 112px; gap: 16px; align-items: stretch; }
+  h1 { font-size: 1.85rem; line-height: 1.35; font-weight: 700; margin: 0 0 14px; letter-spacing: .02em; }
+  h1 .em { color: var(--shu); }
+  h1 .ph { display: inline-block; }
+  .lead { margin: 0 0 20px; }
+
+  /* 正解の旗と溝(動きはここだけ) */
+  .rail { position: relative; min-height: 260px; --x: 50%; }
+  .rail .groove { position: absolute; left: var(--x); top: 8px; bottom: 8px; width: 22px; margin-left: -11px; background: var(--groove); border-radius: 11px; box-shadow: inset 0 3px 4px rgba(0,0,0,.35); }
+  /* 旗の竿の根もと(丸)が溝の真ん中に来るように置く。SVG の 64,96 が丸の中心 */
+  .rail .flag { position: absolute; left: calc(var(--x) - 64px); top: calc(46% - 96px); width: 76px; height: 110px; overflow: visible; }
+  .rail .chip { position: absolute; width: 30px; height: 30px; border-radius: 50%; color: #fff; font-size: 14px; font-weight: 700; line-height: 30px; text-align: center; box-shadow: 0 3px 0 rgba(0,0,0,.25); }
+  .rail .c1 { background: #2563EB; left: calc(var(--x) + 18px); top: 40%; }
+  .rail .c2 { background: #C2410C; left: calc(var(--x) + 22px); top: 62%; }
+  .rail .c3 { background: #15803D; left: calc(var(--x) + 14px); top: 24%; }
+  @media (prefers-reduced-motion: no-preference) {
+    .rail .flag .up { transform-box: view-box; transform-origin: 64px 96px; animation: rise .7s cubic-bezier(.2,.8,.3,1) .4s both; }
+    @keyframes rise { from { transform: scaleY(0); opacity: 0; } to { transform: scaleY(1); opacity: 1; } }
+  }
+
+  /* いちばんのボタン(押せる物は浮かせる) */
+  .cta {
+    display: flex; align-items: center; justify-content: center;
+    min-height: 60px; padding: 12px 20px;
+    background: var(--choco); color: #fff; text-decoration: none;
+    font-size: 1.3rem; font-weight: 700; letter-spacing: .04em;
+    border-radius: 16px; box-shadow: 0 6px 0 var(--choco-edge);
+  }
+  .cta:active { transform: translateY(4px); box-shadow: 0 2px 0 var(--choco-edge); }
+  .note { font-size: .88rem; color: var(--sub); margin: 14px 0 0; }
+
+  h2 { font-size: 1.45rem; line-height: 1.4; font-weight: 700; margin: 48px 0 16px; }
+
+  /* 遊び方 */
+  .steps { list-style: none; margin: 0; padding: 0; }
+  .steps li { display: grid; grid-template-columns: 150px 1fr; gap: 18px; align-items: center; margin: 0 0 22px; }
+  .steps img { border-radius: 18px; border: 4px solid var(--rim); }
+  .steps h3 { font-size: 1.15rem; line-height: 1.45; font-weight: 700; margin: 0 0 6px; }
+  .steps .num { display: inline-block; width: 1.6em; height: 1.6em; line-height: 1.6em; margin-right: 6px; border-radius: 50%; background: var(--choco); color: #fff; text-align: center; font-size: .9em; }
+  .steps p { margin: 0; }
+
+  /* 向いているわけ */
+  .why { margin: 0; padding: 0; list-style: none; }
+  .why li { padding: 0 0 22px; }
+  .why li:last-child { padding-bottom: 0; }
+  .why b { display: block; font-size: 1.1rem; font-weight: 700; }
+
+  /* お題の例(アプリと同じ、言葉と言葉の間の溝) */
+  .topics { list-style: none; margin: 0; padding: 0; }
+  .topics li { display: grid; grid-template-columns: 1fr 64px 1fr; align-items: center; gap: 10px; padding: 10px 0; font-weight: 700; }
+  .topics li span:first-child { text-align: right; }
+  .topics .bar { height: 12px; background: var(--groove); border-radius: 6px; position: relative; }
+  .topics .bar::after { content: ""; position: absolute; top: -5px; width: 10px; height: 22px; border-radius: 5px; background: var(--flag); border: 2px solid var(--flag-edge); left: var(--at); }
+
+  /* よくある質問 */
+  dl { margin: 0; }
+  dt { font-weight: 700; font-size: 1.05rem; margin: 18px 0 2px; }
+  dt:first-child { margin-top: 0; }
+  dd { margin: 0; }
+
+  .again { margin-top: 40px; }
+  footer { max-width: 46rem; margin: 0 auto; padding: 8px 16px 48px; font-size: .9rem; color: var(--sub); }
+  footer a { color: var(--sub); margin-right: 16px; display: inline-block; min-height: 44px; line-height: 44px; }
+
+  @media (max-width: 420px) {
+    .hero { grid-template-columns: 1fr 84px; gap: 6px; }
+    .rail { --x: 68%; }
+    .rail .chip { display: none; }
+    h1 { font-size: 1.5rem; }
+    .steps li { grid-template-columns: 112px 1fr; gap: 14px; }
+    .board { padding: 20px 16px; }
+  }
+</style>
+</head>
+<body>
+<header class="band">
+  <div class="in">
+    <img src="img/icon.png" alt="" width="40" height="40">
+    <b>いいセン</b>
+  </div>
+</header>
+
+<main>
+  <section class="board">
+    <div class="hero">
+      <div>
+        <h1><span class="ph">お正月、</span><span class="ph">親戚が集まったら。</span><br><span class="ph"><span class="em">道具なし</span>で、</span><span class="ph">大人数で遊べる</span><span class="ph">ゲーム</span></h1>
+        <p class="lead">「いいセン」は、スマホを1台回して3〜8人で遊ぶパーティーゲームです。出題役のひとことヒントを聞いて、正解の位置をみんなで当てます。一斉にめくれば「いい線!」「なんでそこ!?」。</p>
+      </div>
+      <div class="rail" aria-hidden="true">
+        <div class="groove"></div>
+        <span class="chip c3">3</span>
+        <span class="chip c1">1</span>
+        <span class="chip c2">2</span>
+        <svg class="flag" viewBox="0 0 76 110">
+          <g class="up">
+            <rect x="61" y="14" width="6" height="82" rx="3" fill="#F4B400" stroke="#2A1C10" stroke-width="3"/>
+            <path d="M4 16 H62 V52 H4 L16 34 Z" fill="#F4B400" stroke="#2A1C10" stroke-width="3.5" stroke-linejoin="round"/>
+          </g>
+          <circle cx="64" cy="96" r="10" fill="#F4B400" stroke="#2A1C10" stroke-width="3.5"/>
+        </svg>
+      </div>
+    </div>
+    <a class="cta" href="https://apps.apple.com/jp/app/apple-store/id6842848343?pt=129674553&amp;ct=web-lp&amp;mt=8">App Store で見る(無料)</a>
+    <p class="note">iPhone 用(iOS 18 以降)。1周の終わりに広告が出ます。</p>
+  </section>
+
+  <h2>遊び方は3つだけ</h2>
+  <ol class="steps">
+    <li>
+      <img src="img/giver.jpg" alt="出題役の画面。「あまい」と「しょっぱい」の間の線に、正解の旗が立っている" width="540" height="1174" loading="lazy">
+      <div>
+        <h3><span class="num">1</span>出題役だけが正解を見る</h3>
+        <p>線の両はしに「あまい」と「しょっぱい」。正解の旗が少しあまい寄りなら、出題役は「みたらしだんご」のように、合う物をひとこと声に出します。</p>
+      </div>
+    </li>
+    <li>
+      <img src="img/place.jpg" alt="印を置く画面。緑の3番の印が線の真ん中あたりに置かれている" width="540" height="1174" loading="lazy">
+      <div>
+        <h3><span class="num">2</span>スマホを回して、こっそり印を置く</h3>
+        <p>ヒントを聞いたら、1人ずつ「ここかな」と線の上を押します。前の人の印は見えません。</p>
+      </div>
+    </li>
+    <li>
+      <img src="img/revealed.jpg" alt="めくった画面。正解の旗のまわりに5人の印が並び、一番近いのはおばあちゃん" width="540" height="1174" loading="lazy">
+      <div>
+        <h3><span class="num">3</span>一斉にめくる</h3>
+        <p>正解に近いほど高い点。出題役を交代して、全員が1回ずつ出題したら1周です。</p>
+      </div>
+    </li>
+  </ol>
+
+  <h2>親戚の集まりに向いているわけ</h2>
+  <section class="board">
+    <ul class="why">
+      <li><b>スマホ1台だけ</b>カードも紙もいりません。こたつのまわりで、スマホを手から手へ回すだけ。</li>
+      <li><b>年の差があっても同じお題で</b>知識やうまさを競う遊びではないので、おじいちゃん・おばあちゃんも小学生も同じお題で遊べます。お題の字は小学校で習う漢字までです。</li>
+      <li><b>誰と誰が通じ合っているか分かる</b>1周ごとに「一番伝わる2人」「伝え上手」「読み上手」が出ます。「おばあちゃんと孫がいちばん近かった」が話のたねに。</li>
+      <li><b>ネットがなくても遊べる</b>帰省先の電波が弱くても大丈夫です。ごはんで中断しても「続きから」で再開できます。</li>
+      <li><b>ログインも登録もいらない</b>遊ぶ人の呼び名と点数は iPhone の中だけに残ります。</li>
+    </ul>
+  </section>
+
+  <h2>お題の例</h2>
+  <section class="board">
+    <ul class="topics">
+      <li><span>お正月っぽい</span><span class="bar" style="--at:18%"></span><span>お正月っぽくない</span></li>
+      <li><span>えんぎがいい</span><span class="bar" style="--at:66%"></span><span>えんぎが悪い</span></li>
+      <li><span>昭和っぽい</span><span class="bar" style="--at:40%"></span><span>令和っぽい</span></li>
+      <li><span>おじいちゃん<br>おばあちゃんが好き</span><span class="bar" style="--at:74%"></span><span>孫が好き</span></li>
+      <li><span>あまい</span><span class="bar" style="--at:30%"></span><span>しょっぱい</span></li>
+    </ul>
+    <p class="note">お題は100組以上。食べもの・気もち・お正月・家族の思い出・ちょっとドキドキする話・もしもの話など。</p>
+  </section>
+
+  <h2>よくある質問</h2>
+  <section class="board">
+    <dl>
+      <dt>何人で遊べますか?</dt>
+      <dd>3人から8人です。呼び名を入れるだけで始められます(「おばあちゃん」でも大丈夫です)。</dd>
+      <dt>1人1台スマホがいりますか?</dt>
+      <dd>いりません。1台の iPhone を順番に回して遊びます。</dd>
+      <dt>お金はかかりますか?</dt>
+      <dd>無料で遊べます。1周の終わりに広告が出ます。アプリの中の「広告を消す」(買い切り)を買うと、広告が出なくなります。</dd>
+      <dt>Android でも遊べますか?</dt>
+      <dd>いまは iPhone だけです(iOS 18 以降)。</dd>
+    </dl>
+  </section>
+
+  <div class="again">
+    <a class="cta" href="https://apps.apple.com/jp/app/apple-store/id6842848343?pt=129674553&amp;ct=web-lp&amp;mt=8">App Store で見る(無料)</a>
+  </div>
+</main>
+
+<footer>
+  <a href="support.html">サポート</a><a href="privacy.html">プライバシーポリシー</a>
+  <div>運営: jun620</div>
+</footer>
+</body>
+</html>
