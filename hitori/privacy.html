@@ -94,8 +94,9 @@
   </section>
 
   <h2>1. 開発者が集める情報</h2>
-  <p>ありません。</p>
+  <p>開発者のサーバーで集める情報はありません。</p>
   <p>このアプリは、アカウントを作ったり、ログインしたりすることはありません。開発者のサーバーもなく、台本や稽古の記録が開発者に届くことはありません。</p>
+  <p>台本の読み取りと声づくり、本物のアプリかの確認のために、Google に送る情報があります。中身は 3. と 4. に書いています。</p>
 
   <h2>2. iPhone の中に保存するもの</h2>
   <p>稽古を続けられるように、次のものを iPhone の中に保存します。</p>
@@ -131,8 +132,16 @@
   <p>Google の決まりはこちら: <a href="https://docs.cloud.google.com/vertex-ai/generative-ai/docs/data-governance">データの扱い(Google Cloud)</a> / <a href="https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/abuse-monitoring">悪用の見張り(Google Cloud)</a>(どちらも英語)</p>
   <p>許可しない場合、台本の取り込みと声づくりはできません。アプリに入っている見本の台本では、送らずに稽古を試せます。</p>
 
-  <h2>4. 本物のアプリかの確認</h2>
-  <p>このアプリになりすました偽物が Google の AI を使えないように、Apple の仕組み(App Attest)と Google の Firebase App Check を使って、本物のアプリかを確かめています。このとき、確かめるための材料が Apple と Google に送られます。台本やあなたの名前は含まれません。Google は確かめるための材料を保存しません。</p>
+  <h2>4. 本物のアプリかの確認と、自動で送られる情報</h2>
+  <p>このアプリになりすました偽物が Google の AI を使えないように、Apple の仕組み(App Attest)と Google の Firebase App Check を使って、本物のアプリかを確かめています。このとき、確かめるための材料が Apple と Google に送られます。</p>
+  <p>確かめるための材料には、このアプリを入れた iPhone ごとに作られる鍵の情報が含まれます。この鍵はアプリを入れ直すと作り直され、ほかのアプリとは共通ではありません。台本やあなたの名前は含まれず、広告には使われません。</p>
+  <p>また、Google の部品(Firebase)は、AI を使うときと確認のときに、次の情報を自動で Google に送ります。</p>
+  <ul>
+    <li>Google の部品の版と、使った AI の種類</li>
+    <li>このアプリの版</li>
+    <li>iPhone の機種と iOS の種類</li>
+  </ul>
+  <p>Google がサービスを動かし、不具合に対応するために使います。あなたを特定するものではなく、広告には使われません。</p>
 
   <h2>5. 購入</h2>
   <ul>
@@ -173,6 +182,7 @@
   <footer>
     <p>運営者: jun620</p>
     <p>制定日: 2026年12月5日</p>
+    <p>改定日: 2026年12月15日</p>
     <p><a href="support.html">サポート・よくある質問</a></p>
   </footer>
 </main>
