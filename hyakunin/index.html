@@ -59,6 +59,22 @@ dd.fuda{font-size:1.1rem}
 .app a.get{display:inline-block;min-height:48px;padding:12px 20px;background:var(--red);color:#fff;border-radius:8px;font-weight:800;text-decoration:none}
 footer{max-width:44rem;margin:0 auto;padding:16px 16px 40px;color:var(--sub);font-size:.85rem}
 footer a{color:var(--sub)}
+.cal{list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(7,1fr);gap:4px}
+.cal a{display:block;min-height:72px;padding:8px 0;background:var(--wash);border-radius:8px;text-align:center;text-decoration:none;line-height:1.3}
+.cal small{display:block;font-size:.72rem;color:var(--sub);white-space:nowrap}
+.cal strong{font-size:1.35rem;font-weight:800;font-variant-numeric:tabular-nums}
+.cal strong.w{font-size:1rem;line-height:1.75rem}
+.cal strong i{font-style:normal;font-size:.72rem}
+.cal a[aria-current]{background:var(--navy);color:#fff}
+.cal a[aria-current] small{color:#fff}
+.day{padding:20px 0 0}
+.plan.js .day:not(.on){display:none}
+.plan{margin-bottom:24px}
+.day h3{font-size:1.05rem;font-weight:800;margin:0 0 8px}
+.day ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;column-gap:16px}
+.day li{padding:8px 0;border-bottom:1px solid var(--line);font-size:1.15rem;line-height:1.5}
+.day li b{color:var(--red);font-weight:700}
+@media (max-width:30rem){.plan .long ul{grid-template-columns:1fr}}
 table.sheet{width:100%;border-collapse:collapse;font-size:.92rem}
 .sheet th,.sheet td{border:1px solid #9AA3B5;padding:4px 8px;vertical-align:top}
 .sheet th{background:var(--wash);text-align:left;font-weight:700}
@@ -91,6 +107,29 @@ table.sheet{width:100%;border-collapse:collapse;font-size:.92rem}
 <h2>テストの範囲ごと(番号順)</h2>
 <p class="lead">学校のテストで範囲が決まっているときは、番号の範囲で見てください。</p>
 <ul class="jump"><li><a href="range-1-20.html">1〜20番</a></li><li><a href="range-21-40.html">21〜40番</a></li><li><a href="range-41-60.html">41〜60番</a></li><li><a href="range-61-80.html">61〜80番</a></li><li><a href="range-81-100.html">81〜100番</a></li></ul>
+
+<h2 id="plan">大会まで2週間の計画表</h2>
+<p class="lead">日を押すと、その日に覚える札が出ます。前の日に間違えた札は、先にやり直しましょう。</p>
+<div class="plan">
+<ol class="cal"><li><a href="#day1"><small>1日目</small><strong>7<i>首</i></strong><small>一字</small></a></li><li><a href="#day2"><small>2日目</small><strong>7<i>首</i></strong><small>二字</small></a></li><li><a href="#day3"><small>3日目</small><strong>7<i>首</i></strong><small>二字</small></a></li><li><a href="#day4"><small>4日目</small><strong>7<i>首</i></strong><small>二字</small></a></li><li><a href="#day5"><small>5日目</small><strong>7<i>首</i></strong><small>二字</small></a></li><li><a href="#day6"><small>6日目</small><strong>7<i>首</i></strong><small>二字</small></a></li><li><a href="#day7"><small>7日目</small><strong>7<i>首</i></strong><small>二字</small></a></li><li><a href="#day8"><small>8日目</small><strong>9<i>首</i></strong><small>三字</small></a></li><li><a href="#day9"><small>9日目</small><strong>9<i>首</i></strong><small>三字</small></a></li><li><a href="#day10"><small>10日目</small><strong>9<i>首</i></strong><small>三字</small></a></li><li><a href="#day11"><small>11日目</small><strong>10<i>首</i></strong><small>三字</small></a></li><li><a href="#day12"><small>12日目</small><strong>8<i>首</i></strong><small>四・五</small></a></li><li><a href="#day13"><small>13日目</small><strong>6<i>首</i></strong><small>六字</small></a></li><li><a href="#day14"><small>14日目</small><strong class="w">復習</strong><small>全部</small></a></li></ol>
+<div class="day" id="day1"><h3>1日目 一字決まりの7首</h3><ul class="mincho"><li><b>む</b> → きり</li><li><b>す</b> → ゆめ</li><li><b>め</b> → くも</li><li><b>ふ</b> → むべ</li><li><b>さ</b> → いづ</li><li><b>ほ</b> → ただ</li><li><b>せ</b> → われ</li></ul></div><div class="day" id="day2"><h3>2日目 二字決まりの7首</h3><ul class="mincho"><li><b>あひ</b> → むか</li><li><b>あけ</b> → なほ</li><li><b>あし</b> → なが</li><li><b>いに</b> → けふ</li><li><b>うか</b> → はげ</li><li><b>うら</b> → こひ</li><li><b>おく</b> → こゑ</li></ul></div><div class="day" id="day3"><h3>3日目 二字決まりの7首</h3><ul class="mincho"><li><b>をぐ</b> → いま</li><li><b>おと</b> → かけ</li><li><b>おも</b> → うき</li><li><b>かく</b> → さし</li><li><b>かさ</b> → しろ</li><li><b>きり</b> → ころ</li><li><b>こひ</b> → ひと</li></ul></div><div class="day" id="day4"><h3>4日目 二字決まりの7首</h3><ul class="mincho"><li><b>こぬ</b> → やく</li><li><b>この</b> → もみ</li><li><b>これ</b> → しる</li><li><b>しの</b> → もの</li><li><b>しら</b> → つら</li><li><b>たか</b> → とや</li><li><b>たき</b> → なこ</li></ul></div><div class="day" id="day5"><h3>5日目 二字決まりの7首</h3><ul class="mincho"><li><b>たご</b> → ふじ</li><li><b>たち</b> → まつ</li><li><b>たま</b> → しの</li><li><b>たれ</b> → まつ</li><li><b>ちは</b> → から</li><li><b>つき</b> → わが</li><li><b>つく</b> → こひ</li></ul></div><div class="day" id="day6"><h3>6日目 二字決まりの7首</h3><ul class="mincho"><li><b>なつ</b> → くも</li><li><b>ひさ</b> → しづ</li><li><b>みせ</b> → ぬれ</li><li><b>みち</b> → みだ</li><li><b>みよ</b> → ふる</li><li><b>もも</b> → なほ</li><li><b>もろ</b> → はな</li></ul></div><div class="day" id="day7"><h3>7日目 二字決まりの7首</h3><ul class="mincho"><li><b>やへ</b> → ひと</li><li><b>やす</b> → かた</li><li><b>ゆふ</b> → あし</li><li><b>ゆら</b> → ゆく</li><li><b>よを</b> → よに</li><li><b>よも</b> → ねや</li><li><b>わび</b> → みを</li></ul></div><div class="day" id="day8"><h3>8日目 三字決まりの9首</h3><ul class="mincho"><li><b>あきか</b> → もれ</li><li><b>あきの</b> → わが</li><li><b>あさぢ</b> → あま</li><li><b>あまつ</b> → をと</li><li><b>あまの</b> → みか</li><li><b>あらざ</b> → いま</li><li><b>あらし</b> → たつ</li><li><b>ありあ</b> → あか</li><li><b>ありま</b> → いで</li></ul></div><div class="day" id="day9"><h3>9日目 三字決まりの9首</h3><ul class="mincho"><li><b>あはぢ</b> → いく</li><li><b>あはれ</b> → みの</li><li><b>いまこ</b> → あり</li><li><b>いまは</b> → ひと</li><li><b>おほえ</b> → まだ</li><li><b>おほけ</b> → わが</li><li><b>あふこ</b> → ひと</li><li><b>かぜを</b> → くだ</li><li><b>かぜそ</b> → みそ</li></ul></div><div class="day" id="day10"><h3>10日目 三字決まりの9首</h3><ul class="mincho"><li><b>ながか</b> → みだ</li><li><b>ながら</b> → うし</li><li><b>なげき</b> → いか</li><li><b>なげけ</b> → かこ</li><li><b>なにし</b> → ひと</li><li><b>はなさ</b> → ふり</li><li><b>はなの</b> → わが</li><li><b>はるす</b> → ころ</li><li><b>はるの</b> → かひ</li></ul></div><div class="day" id="day11"><h3>11日目 三字決まりの10首</h3><ul class="mincho"><li><b>ひとも</b> → よを</li><li><b>ひとは</b> → はな</li><li><b>みかき</b> → ひる</li><li><b>みかの</b> → いつ</li><li><b>やまが</b> → なが</li><li><b>やまざ</b> → ひと</li><li><b>わがい</b> → よを</li><li><b>わがそ</b> → ひと</li><li><b>わすら</b> → ひと</li><li><b>わすれ</b> → けふ</li></ul></div><div class="day long" id="day12"><h3>12日目 四字・五字決まりの8首</h3><ul class="mincho"><li><b>こころあ</b> → おき</li><li><b>こころに</b> → こひ</li><li><b>ちぎりお</b> → あは</li><li><b>ちぎりき</b> → すゑ</li><li><b>なにはえ</b> → みを</li><li><b>なにはが</b> → あは</li><li><b>よのなかよ</b> → やま</li><li><b>よのなかは</b> → あま</li></ul></div><div class="day long" id="day13"><h3>13日目 六字決まりの6首</h3><ul class="mincho"><li><b>あさぼらけあ</b> → よし</li><li><b>あさぼらけう</b> → あら</li><li><b>きみがためを</b> → なが</li><li><b>きみがためは</b> → わが</li><li><b>わたのはらこ</b> → くも</li><li><b>わたのはらや</b> → ひと</li></ul></div><div class="day" id="day14"><h3>14日目 総復習</h3><p>新しい札は覚えません。100首を通して取り、間違えた札だけやり直します。</p></div>
+</div>
+<script>
+(function(){
+  var plan=document.querySelector(".plan"),links=plan.querySelectorAll(".cal a"),days=plan.querySelectorAll(".day");
+  function show(n){
+    for(var i=0;i<links.length;i++){
+      if(i===n)links[i].setAttribute("aria-current","true");else links[i].removeAttribute("aria-current");
+      days[i].classList.toggle("on",i===n);
+    }
+  }
+  links.forEach(function(a,i){a.addEventListener("click",function(ev){ev.preventDefault();show(i);});});
+  plan.classList.add("js");
+  var m=/^#day(\d+)$/.exec(location.hash);
+  show(m&&m[1]>=1&&m[1]<=14?m[1]-1:0);
+})();
+</script>
+<p>大会の日と範囲に合わせた計画は、iPhone の無料アプリ「<a href="https://apps.apple.com/jp/app/apple-store/id6834567648?pt=129674553&ct=web-plan&mt=8">百人一首 本番に間に合う暗記</a>」が作ります。</p>
 
 <h2>印刷する</h2>
 <ul class="jump">
