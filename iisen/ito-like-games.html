@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ito みたいなゲーム6つ｜無料アプリとカードを好きだったところで選ぶ</title>
+<meta name="description" content="ito が楽しかった人へ。好きだったところから選べる、似た楽しさのゲームを6つ紹介します。スマホですぐ遊べる無料のものが4つ、カードなどの箱で遊ぶものが2つ。人数と価格も並べました。">
+<link rel="canonical" href="https://jun-620.github.io/iisen/ito-like-games.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="ito みたいなゲーム6つ｜無料アプリとカードを好きだったところで選ぶ">
+<meta property="og:description" content="ito が楽しかった人へ。好きだったところから選べる、似た楽しさのゲームを6つ紹介します。スマホですぐ遊べる無料のものが4つ、カードなどの箱で遊ぶものが2つ。人数と価格も並べました。">
+<meta property="og:url" content="https://jun-620.github.io/iisen/ito-like-games.html">
+<meta property="og:image" content="https://jun-620.github.io/iisen/img/revealed.jpg">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="img/icon.png">
+<link rel="apple-touch-icon" href="img/icon.png">
+<style>
+  /* 見た目の決まりは projects/sense-game/design.md の「5. Google 向けの紹介ページ」 */
+  :root {
+    color-scheme: light;
+    --shu: #C8361F;       /* 朱。アイコンの地。上の帯だけ */
+    --wood: #ECD6B0;      /* 白木の地 */
+    --grain: #E3C99E;     /* 木目 */
+    --rim: #D2B07E;       /* はめ込んだ板の木の縁 */
+    --dent: #DDBA88;      /* くぼみ */
+    --ink: #2E2116;       /* 文字 */
+    --sub: #5B4630;       /* 小さい文字 */
+    --choco: #4A2C14;     /* いちばんのボタン */
+    --choco-edge: #24140A;
+    --groove: #5B3818;    /* 溝 */
+    --flag: #F4B400;      /* 山吹。正解の旗だけ */
+    --flag-edge: #2A1C10;
+    --star: #B8892B;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    color: var(--ink);
+    background-color: var(--wood);
+    background-image:
+      repeating-linear-gradient(90deg, transparent 0 22px, var(--grain) 22px 24px, transparent 24px 41px, rgba(227,201,158,.55) 41px 42px, transparent 42px 57px);
+    font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", "Meiryo", sans-serif;
+    font-size: 17px;
+    line-height: 1.85;
+    overflow-wrap: anywhere;
+  }
+  a { color: var(--ink); text-underline-offset: 4px; }
+  img { display: block; max-width: 100%; height: auto; }
+
+  /* 上の朱の帯 */
+  .band { background: var(--shu); color: #fff; }
+  .band .in { max-width: 46rem; margin: 0 auto; padding: 12px 16px; display: flex; align-items: center; gap: 12px; }
+  .band img { width: 40px; height: 40px; border-radius: 10px; }
+  .band b { font-size: 1.15rem; font-weight: 700; letter-spacing: .06em; }
+
+  main { max-width: 46rem; margin: 0 auto; padding: 24px 16px 40px; }
+
+  /* はめ込んだ白い板(読む物) */
+  .board {
+    background: #fff;
+    border: 6px solid var(--rim);
+    border-radius: 22px;
+    box-shadow: inset 0 3px 0 rgba(0,0,0,.06);
+    padding: 24px 20px;
+  }
+
+  h1 { font-size: 1.85rem; line-height: 1.35; font-weight: 700; margin: 0 0 14px; letter-spacing: .02em; }
+  h1 .em { color: var(--shu); }
+  h1 .ph { display: inline-block; }
+  .lead { margin: 0 0 20px; }
+
+  /* いちばんのボタン(押せる物は浮かせる) */
+  .cta {
+    display: flex; align-items: center; justify-content: center;
+    min-height: 60px; padding: 12px 20px;
+    background: var(--choco); color: #fff; text-decoration: none;
+    font-size: 1.3rem; font-weight: 700; letter-spacing: .04em;
+    border-radius: 16px; box-shadow: 0 6px 0 var(--choco-edge);
+  }
+  .cta:active { transform: translateY(4px); box-shadow: 0 2px 0 var(--choco-edge); }
+  .note { font-size: .88rem; color: var(--sub); margin: 14px 0 0; }
+
+  h2 { font-size: 1.45rem; line-height: 1.4; font-weight: 700; margin: 48px 0 16px; }
+
+  /* よくある質問 */
+  dl { margin: 0; }
+  dt { font-weight: 700; font-size: 1.05rem; margin: 18px 0 2px; }
+  dt:first-child { margin-top: 0; }
+  dd { margin: 0; }
+
+  .again { margin-top: 40px; }
+  footer { max-width: 46rem; margin: 0 auto; padding: 8px 16px 48px; font-size: .9rem; color: var(--sub); }
+  footer a { color: var(--sub); margin-right: 16px; display: inline-block; min-height: 44px; line-height: 44px; }
+
+  @media (max-width: 420px) {
+    h1 { font-size: 1.5rem; }
+    .board { padding: 20px 16px; }
+  }
+
+  /* ここから下は、このページだけ */
+  h1.top { margin-top: 8px; }
+  .like { display: block; font-size: 1rem; font-weight: 400; color: var(--sub); }
+  .pick { list-style: none; margin: -8px 0; padding: 0; }
+  .grp { margin: 0 0 14px; font-weight: 700; }
+  .grp.next { margin-top: 32px; }
+  .pick a { display: block; padding: 10px 0; text-decoration: none; }
+  .pick b { font-size: 1.2rem; text-decoration: underline; text-decoration-thickness: 2px; }
+  .pick .meta { display: block; font-size: .92rem; }
+  .game { scroll-margin-top: 16px; }
+  .game p { margin: 0 0 10px; }
+  .game .cta { margin-top: 20px; }
+  .game .note { margin: 14px 0 0; }
+  h3 { font-size: 1.1rem; margin: 20px 0 4px; }
+  .plain { margin: 0; padding-left: 1.3em; }
+  .shots { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; max-width: 440px; margin: 18px auto; }
+  .shots img { border-radius: 18px; border: 4px solid var(--rim); }
+  .game .cap { margin: -6px 0 0; text-align: center; }
+  .legal { margin-top: 40px; }
+</style>
+</head>
+<body>
+<header class="band">
+  <div class="in">
+    <img src="img/icon.png" alt="" width="40" height="40">
+    <b>いいセン</b>
+  </div>
+</header>
+
+<main>
+  <h1 class="top"><span class="ph">ito みたいなゲーム、</span><span class="ph">どれにする?</span></h1>
+  <p class="lead">ito が楽しかった人へ。「どこが好きだったか」で、次に遊ぶゲームは変わります。似た楽しさのあるゲームを、スマホですぐ遊べる無料のものから順に6つ選びました。</p>
+
+  <nav class="board" aria-label="好きだったところで選ぶ">
+    <p class="grp">スマホですぐ・無料</p>
+    <ul class="pick">
+      <li><a href="#kachikan"><span class="like">数字を言葉でたとえる</span><b>価値観ナンバー</b><span class="meta">2〜8人・ブラウザ(iPhone も Android も)</span></a></li>
+      <li><a href="#ishisotsu"><span class="like">数字を言葉でたとえる</span><b>意思疎通</b><span class="meta">2人から・iPhone アプリ</span></a></li>
+      <li><a href="#iisen"><span class="like">感覚のズレが見える</span><b>いいセン(当サイトのアプリ)</b><span class="meta">3〜8人・iPhone アプリ</span></a></li>
+      <li><a href="#futsu"><span class="like">「ふつう」のちがいで話がはずむ</span><b>みんなのふつう</b><span class="meta">3〜8人・iPhone アプリ</span></a></li>
+    </ul>
+    <p class="grp next">箱を買って遊ぶ</p>
+    <ul class="pick">
+      <li><a href="#justone"><span class="like">みんなで協力する</span><b>ジャスト・ワン</b><span class="meta">3〜7人・3,850円</span></a></li>
+      <li><a href="#haa"><span class="like">伝わらなくて笑う</span><b>はぁって言うゲーム</b><span class="meta">3〜8人・1,760円</span></a></li>
+    </ul>
+  </nav>
+
+  <section class="game" id="kachikan">
+    <h2><span class="like">数字を言葉でたとえるのが好きなら</span>価値観ナンバー</h2>
+    <p>遊び方が ito にとても近いゲームです。1〜100の数字を言葉で伝え、みんなで大きい順に並べます。ブラウザで開くだけで、離れた友だちとも遊べます。</p>
+    <p><a href="https://kachikan-number.com/">価値観ナンバーの公式サイト</a></p>
+  </section>
+
+  <section class="game" id="ishisotsu">
+    <h2><span class="like">数字を言葉でたとえるのが好きで、アプリがいいなら</span>意思疎通</h2>
+    <p>こちらも1〜100の数字を言葉で伝え、大きい順に並べるゲームです。1人に配る数字の枚数を変えられるので、2人でも遊びやすくなっています。</p>
+    <p><a href="https://apps.apple.com/jp/app/id6479680972">意思疎通を App Store で見る</a></p>
+  </section>
+
+  <section class="game" id="iisen">
+    <h2><span class="like">感覚のズレが見えるのが好きなら</span>いいセン</h2>
+    <div class="board">
+      <p class="first">線の両はしに「あまい」と「しょっぱい」。正解の位置を知っているのは、出題役1人だけです。出題役が「みたらしだんご」とひとこと言い、ほかの人は「ここかな」と思う所に印を置きます。一斉にめくると、誰の感覚が近いかがひと目で分かります。</p>
+      <div class="shots">
+        <img src="img/place.jpg" alt="印を置く画面。緑の3番の印が線の真ん中あたりに置かれている" width="540" height="1174" loading="lazy">
+        <img src="img/revealed.jpg" alt="めくった画面。正解の旗のまわりに5人の印が並び、一番近いのはおばあちゃん" width="540" height="1174" loading="lazy">
+      </div>
+      <p class="note cap">左は印を置く画面、右は別のお題で一斉にめくった画面です。</p>
+      <h3>ito とちがうところ</h3>
+      <ul class="plain">
+        <li>秘密を持つのは1人だけ。ほかの人は当てる側です</li>
+        <li>協力ではなく、近いほど高い点が入ります</li>
+        <li>1周すると「一番伝わる2人」が出ます</li>
+      </ul>
+      <h3>向かないとき</h3>
+      <p>2人だけのとき、離れて遊ぶとき、Android しかないとき(iPhone 用、iOS 18 以降)。</p>
+      <a class="cta" href="https://apps.apple.com/jp/app/apple-store/id6842848343?pt=129674553&amp;ct=web-ito&amp;mt=8">App Store で見る(無料)</a>
+      <p class="note"><a href="./">いいセンの遊び方をもっと見る</a></p>
+    </div>
+  </section>
+
+  <section class="game" id="futsu">
+    <h2><span class="like">「ふつう」のちがいで話をはずませたいなら</span>みんなのふつう</h2>
+    <p>お題に、自分の「ふつう」を答えるだけ。みんなの平均に近い人と、一番ズレていた人が発表されます。自分たちでお題を作ることもできます。</p>
+    <p><a href="https://apps.apple.com/jp/app/id6771663973">みんなのふつうを App Store で見る</a></p>
+  </section>
+
+  <section class="game" id="justone">
+    <h2><span class="like">みんなで協力するのが好きなら</span>ジャスト・ワン</h2>
+    <p>1人が答える役になり、ほかの人がヒントを1つずつ書きます。ヒントがほかの人とかぶると、答える人には見せられません。「みんなが書きそうだから、あえて外す」と考えるのが楽しいゲームです。</p>
+    <p><a href="https://arclightgames.jp/product/707sjh/">ジャスト・ワンの公式ページ</a></p>
+  </section>
+
+  <section class="game" id="haa">
+    <h2><span class="like">伝わらなくて笑うのが好きなら</span>はぁって言うゲーム</h2>
+    <p>怒っている「はぁ」か、感心している「はぁ」か。同じセリフを声と表情だけで演じ分けて、当て合います。言葉でたとえるのが苦手な人がいるときにも。</p>
+    <p><a href="https://www.gentosha-edu.co.jp/smp/book/b378746.html">はぁって言うゲームの公式ページ</a></p>
+  </section>
+
+  <h2>よくある質問</h2>
+  <dl>
+    <dt>2人で遊べるのは?</dt>
+    <dd>この中では、価値観ナンバーと意思疎通です。ito も2人から遊べます。</dd>
+    <dt>Android で遊べるのは?</dt>
+    <dd>価値観ナンバーは、ブラウザで開くので Android でも遊べます。</dd>
+    <dt>ito をもっと大人数で遊びたいときは?</dt>
+    <dd><a href="https://arclightgames.jp/product/705rainbow/">ito レインボー</a>は2〜14人用で、2チームに分かれて競う遊び方も入っています。</dd>
+  </dl>
+
+  <p class="note legal">ito は株式会社アークライトの商品です。このページと「いいセン」は、ito や紹介した他社のゲームの公式とは関係ありません。人数と価格(税込)は、2026年12月27日に各公式ページと App Store で確認しました。無料のものにも、広告やアプリ内課金があることがあります。</p>
+</main>
+
+<footer>
+  <a href="./">いいセン</a><a href="support.html">サポート</a><a href="privacy.html">プライバシーポリシー</a>
+  <div>運営: jun620</div>
+</footer>
+</body>
+</html>
