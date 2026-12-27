@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3人で遊べるゲーム8つ｜道具なしで、3人とも役がある遊び</title>
+<meta name="description" content="3人で、道具なしですぐ遊べるゲームを8つ紹介します。1人が余らず、全員に役があるものだけを選びました。車の中で声だけで遊べるもの、手を使うもの、スマホ1台を回すものに分けています。">
+<link rel="canonical" href="https://jun-620.github.io/iisen/3-player-games.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="3人で遊べるゲーム8つ｜道具なしで、3人とも役がある遊び">
+<meta property="og:description" content="3人で、道具なしですぐ遊べるゲームを8つ紹介します。1人が余らず、全員に役があるものだけを選びました。車の中で声だけで遊べるもの、手を使うもの、スマホ1台を回すものに分けています。">
+<meta property="og:url" content="https://jun-620.github.io/iisen/3-player-games.html">
+<meta property="og:image" content="https://jun-620.github.io/iisen/img/revealed.jpg">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="img/icon.png">
+<link rel="apple-touch-icon" href="img/icon.png">
+<style>
+  /* 見た目の決まりは projects/sense-game/design.md の「5. Google 向けの紹介ページ」 */
+  :root {
+    color-scheme: light;
+    --shu: #C8361F;       /* 朱。アイコンの地。上の帯だけ */
+    --wood: #ECD6B0;      /* 白木の地 */
+    --grain: #E3C99E;     /* 木目 */
+    --rim: #D2B07E;       /* はめ込んだ板の木の縁 */
+    --dent: #DDBA88;      /* くぼみ */
+    --ink: #2E2116;       /* 文字 */
+    --sub: #5B4630;       /* 小さい文字 */
+    --choco: #4A2C14;     /* いちばんのボタン */
+    --choco-edge: #24140A;
+    --groove: #5B3818;    /* 溝 */
+    --flag: #F4B400;      /* 山吹。正解の旗だけ */
+    --flag-edge: #2A1C10;
+    --star: #B8892B;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    color: var(--ink);
+    background-color: var(--wood);
+    background-image:
+      repeating-linear-gradient(90deg, transparent 0 22px, var(--grain) 22px 24px, transparent 24px 41px, rgba(227,201,158,.55) 41px 42px, transparent 42px 57px);
+    font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", "Meiryo", sans-serif;
+    font-size: 17px;
+    line-height: 1.85;
+    overflow-wrap: anywhere;
+  }
+  a { color: var(--ink); text-underline-offset: 4px; }
+  img { display: block; max-width: 100%; height: auto; }
+
+  /* 上の朱の帯 */
+  .band { background: var(--shu); color: #fff; }
+  .band .in { max-width: 46rem; margin: 0 auto; padding: 12px 16px; display: flex; align-items: center; gap: 12px; }
+  .band img { width: 40px; height: 40px; border-radius: 10px; }
+  .band b { font-size: 1.15rem; font-weight: 700; letter-spacing: .06em; }
+
+  main { max-width: 46rem; margin: 0 auto; padding: 24px 16px 40px; }
+
+  /* はめ込んだ白い板(読む物) */
+  .board {
+    background: #fff;
+    border: 6px solid var(--rim);
+    border-radius: 22px;
+    box-shadow: inset 0 3px 0 rgba(0,0,0,.06);
+    padding: 24px 20px;
+  }
+
+  h1 { font-size: 1.85rem; line-height: 1.35; font-weight: 700; margin: 0 0 14px; letter-spacing: .02em; }
+  h1 .em { color: var(--shu); }
+  h1 .ph { display: inline-block; }
+  .lead { margin: 0 0 20px; }
+
+  /* いちばんのボタン(押せる物は浮かせる) */
+  .cta {
+    display: flex; align-items: center; justify-content: center;
+    min-height: 60px; padding: 12px 20px;
+    background: var(--choco); color: #fff; text-decoration: none;
+    font-size: 1.3rem; font-weight: 700; letter-spacing: .04em;
+    border-radius: 16px; box-shadow: 0 6px 0 var(--choco-edge);
+  }
+  .cta:active { transform: translateY(4px); box-shadow: 0 2px 0 var(--choco-edge); }
+  .note { font-size: .88rem; color: var(--sub); margin: 14px 0 0; }
+
+  h2 { font-size: 1.45rem; line-height: 1.4; font-weight: 700; margin: 48px 0 16px; }
+
+  /* よくある質問 */
+  dl { margin: 0; }
+  dt { font-weight: 700; font-size: 1.05rem; margin: 18px 0 2px; }
+  dt:first-child { margin-top: 0; }
+  dd { margin: 0; }
+
+  .again { margin-top: 40px; }
+  footer { max-width: 46rem; margin: 0 auto; padding: 8px 16px 48px; font-size: .9rem; color: var(--sub); }
+  footer a { color: var(--sub); margin-right: 16px; display: inline-block; min-height: 44px; line-height: 44px; }
+
+  @media (max-width: 420px) {
+    h1 { font-size: 1.5rem; }
+    .board { padding: 20px 16px; }
+  }
+
+  /* ここから下は、このページだけ */
+  h1.top { margin-top: 8px; }
+  .like { display: block; font-size: 1rem; font-weight: 400; color: var(--sub); }
+  .pick { list-style: none; margin: -8px 0; padding: 0; }
+  .grp { margin: 0 0 14px; font-weight: 700; }
+  .grp.next { margin-top: 32px; }
+  .pick a { display: block; padding: 10px 0; text-decoration: none; }
+  .pick b { font-size: 1.2rem; text-decoration: underline; text-decoration-thickness: 2px; }
+  .pick .meta { display: block; font-size: .92rem; }
+  .game { scroll-margin-top: 16px; }
+  .game p { margin: 0 0 10px; }
+  .game .cta { margin-top: 20px; }
+  .game .note { margin: 14px 0 0; }
+  h3 { font-size: 1.25rem; margin: 32px 0 6px; }
+  .plain { margin: 0; padding-left: 1.3em; }
+  .shots { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; max-width: 440px; margin: 18px auto; }
+  .shots img { border-radius: 18px; border: 4px solid var(--rim); }
+  .game .cap { margin: -6px 0 18px; text-align: center; }
+  .legal { margin-top: 40px; }
+</style>
+</head>
+<body>
+<header class="band">
+  <div class="in">
+    <img src="img/icon.png" alt="" width="40" height="40">
+    <b>いいセン</b>
+  </div>
+</header>
+
+<main>
+  <h1 class="top"><span class="ph">3人で遊べるゲーム、</span><span class="ph"><span class="em">道具なし</span>で8つ</span></h1>
+  <p class="lead">3人で遊ぶと、2人が対戦して1人が見ているだけになりがちです。ここでは、3人全員にずっと役があるものだけを選びました。必要なのは、あってもスマホ1台だけです。</p>
+
+  <nav class="board" aria-label="いまいる場所で選ぶ">
+    <p class="grp">座ったまま、声だけで(車・待ち時間)</p>
+    <ul class="pick">
+      <li><a href="#sorou"><b>そろえてゲーム</b><span class="meta">3人で協力・1回10秒</span></a></li>
+      <li><a href="#uso"><b>2つのホントと1つのウソ</b><span class="meta">だまし合い・1人2分くらい</span></a></li>
+      <li><a href="#shitsumon"><b>20の質問</b><span class="meta">2人で協力して当てる・5分くらい</span></a></li>
+      <li><a href="#tatoe"><b>1〜10でたとえるゲーム</b><span class="meta">感覚のズレで笑う・1回1分</span></a></li>
+    </ul>
+    <p class="grp next">手を使って(部屋・お店)</p>
+    <ul class="pick">
+      <li><a href="#yubisuma"><b>指スマ</b><span class="meta">読み合い・3分くらい</span></a></li>
+      <li><a href="#atodashi"><b>後出しじゃんけん</b><span class="meta">反射神経・1回5秒</span></a></li>
+    </ul>
+    <p class="grp next">スマホ1台を回して</p>
+    <ul class="pick">
+      <li><a href="#wolf"><b>ワードウルフ</b><span class="meta">会話で見抜く・5分くらい</span></a></li>
+      <li><a href="#iisen"><b>いいセン(当サイトのアプリ)</b><span class="meta">感覚の近さを当てる・1周5分くらい</span></a></li>
+    </ul>
+  </nav>
+
+  <h2>座ったまま、声だけで</h2>
+
+  <section class="game" id="sorou">
+    <h3>そろえてゲーム</h3>
+    <p>「赤い食べものといえば?」のようにお題を1つ決め、「せーの」で同時に答えます。3人の答えがそろったら成功です。</p>
+    <p><b>3人だと:</b> 2人までそろって1人だけ違う、という惜しい形がよく出ます。「なんでそっち!?」と言い合うところまでがゲームです。</p>
+  </section>
+
+  <section class="game" id="uso">
+    <h3>2つのホントと1つのウソ</h3>
+    <p>1人が自分の話を3つ言います。本当の話が2つ、ウソが1つ。残りの2人が、どれがウソかを当てます。</p>
+    <p><b>3人だと:</b> 当てる2人で相談できます。よく知っている相手ほど「そんな話、聞いてない」が出てきます。</p>
+  </section>
+
+  <section class="game" id="shitsumon">
+    <h3>20の質問</h3>
+    <p>1人が、物や人を1つ思い浮かべます。残りの2人は「食べられる?」「この部屋にある?」など、「はい」か「いいえ」で答えられる質問を合わせて20回までして、正体を当てます。</p>
+    <p><b>3人だと:</b> 質問する2人がチームになれるので、当たったときに一緒に喜べます。</p>
+  </section>
+
+  <section class="game" id="tatoe">
+    <h3>1〜10でたとえるゲーム</h3>
+    <p>「からい食べもの」のようにテーマを決めます。1人が1〜10の数字を心の中で決め、その強さに合うものを1つ言います。残りの2人は、数字がいくつかを予想します。近かったほうの勝ちです。</p>
+    <p><b>3人だと:</b> 当てる2人の勝負になります。「カレーは5でしょ」「いや、8」と、感覚の違いがそのまま話のたねになります。</p>
+  </section>
+
+  <h2>手を使って</h2>
+
+  <section class="game" id="yubisuma">
+    <h3>指スマ</h3>
+    <p>全員が両手をグーにして前に出します。順番に「いっせーの、3」のように数を言い、同時に好きな数だけ親指を立てます。言った数と、立った親指の合計が同じなら、片手を下ろせます。先に両手を下ろした人の勝ちです。地域によって、かけ声や名前が違います。</p>
+    <p><b>3人だと:</b> 最初は0〜6の7通り。読み合いができて、運だけでも終わらない、ちょうどいい数です。</p>
+  </section>
+
+  <section class="game" id="atodashi">
+    <h3>後出しじゃんけん</h3>
+    <p>1人が親になり、「勝って」「負けて」「あいこにして」のどれかを言ってから、じゃんけんの手を出します。残りの2人は、すぐに言われたとおりの手を出します。早く正しく出せたほうの勝ちです。</p>
+    <p><b>3人だと:</b> 親が審判も兼ねるので、もめません。「負けて」が意外なほど難しいので、そこから始めるのがおすすめです。</p>
+  </section>
+
+  <h2>スマホ1台を回して</h2>
+
+  <section class="game" id="wolf">
+    <h3>ワードウルフ</h3>
+    <p>3人のうち1人だけに、少し違う言葉が配られます(2人は「うどん」、1人は「そば」など)。自分が仲間外れかどうか分からないまま、その言葉について話し、最後に誰が違ったかを当てます。言葉を配ってくれる無料のアプリやサイトがいくつもあります。</p>
+    <p><b>3人だと:</b> 2対1なので、最後の1票で決まります。人数が少ないぶん、一言ごとに疑われます。</p>
+  </section>
+
+  <section class="game" id="iisen">
+    <h3>いいセン</h3>
+    <div class="board">
+      <p class="first">上の「1〜10でたとえるゲーム」を、数字ではなく線の上で遊ぶ形にした、当サイトの iPhone アプリです。線の両はしに「あまい」と「しょっぱい」。正解の位置を知っている出題役が「みたらしだんご」とひとこと言い、残りの2人が「ここかな」と思う所に印を置きます。最後に一斉にめくります。</p>
+      <div class="shots">
+        <img src="img/place.jpg" alt="印を置く画面。緑の3番の印が線の真ん中あたりに置かれている" width="540" height="1174" loading="lazy">
+        <img src="img/revealed.jpg" alt="めくった画面。正解の旗のまわりに5人の印が並び、一番近いのはおばあちゃん" width="540" height="1174" loading="lazy">
+      </div>
+      <p class="note cap">左は印を置く画面、右は一斉にめくった画面です(右は5人で遊んだ例)。</p>
+      <p><b>3人だと:</b> 出題役を1回ずつ回して3問で1周。終わると「いちばん伝わる2人」が出ます。お題と点数はアプリに任せられます。</p>
+      <p><b>向かないとき:</b> 離れて遊ぶとき、Android しかないとき(iPhone 用、iOS 18 以降)。</p>
+      <a class="cta" href="https://apps.apple.com/jp/app/apple-store/id6842848343?pt=129674553&amp;ct=web-3nin&amp;mt=8">App Store で見る(無料)</a>
+      <p class="note">広告が出ます。広告を消す買い切りもあります。<a href="./">いいセンの遊び方をもっと見る</a></p>
+    </div>
+  </section>
+
+  <h2>よくある質問</h2>
+  <dl>
+    <dt>車の中で遊べるのは?</dt>
+    <dd>そろえてゲーム、2つのホントと1つのウソ、20の質問、1〜10でたとえるゲームの4つは声だけで遊べます。運転する人は、運転を優先してください。</dd>
+    <dt>4人になったら?</dt>
+    <dd>8つとも、4人でもそのまま遊べます。</dd>
+    <dt>もっと似たゲームを探すには?</dt>
+    <dd>言葉でたとえる遊びが気に入ったら、<a href="ito-like-games.html">ito みたいなゲーム6つ</a>もどうぞ。</dd>
+  </dl>
+
+  <p class="note legal">かかる時間は目安です。遊び方は、よく知られているものをもとに3人向けにまとめました。</p>
+</main>
+
+<footer>
+  <a href="./">いいセン</a><a href="ito-like-games.html">ito みたいなゲーム6つ</a><a href="support.html">サポート</a><a href="privacy.html">プライバシーポリシー</a>
+  <div>運営: jun620</div>
+</footer>
+</body>
+</html>
