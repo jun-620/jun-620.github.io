@@ -82,9 +82,24 @@ table.sheet{width:100%;border-collapse:collapse;font-size:.92rem}
 .sheet b{color:var(--red);font-weight:700}
 .sheet td.blank{height:2.6em;width:46%}
 .printbtn{min-height:48px;padding:12px 20px;font:inherit;font-weight:800;background:var(--navy);color:#fff;border:0;border-radius:8px;cursor:pointer}
+.one{display:grid;grid-template-columns:1fr 1fr;gap:0 16px;align-items:start}
+@media screen and (max-width:40rem){.one{grid-template-columns:1fr}}
+.sheet td.n{white-space:nowrap}
+.one td.k{color:var(--red);font-weight:700;white-space:nowrap;width:6.6em}
+.btns{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.btns select{min-height:48px;font:inherit;padding:0 12px;border:1px solid var(--dim);border-radius:8px;background:#fff;color:inherit}
+.paper{display:none}
 @media print{
   .board,.app,footer,.noprint,.jump{display:none!important}
-  main{max-width:none;padding:0}
+  .full{display:none}
+  body.long .full{display:table}
+  body.long .one{display:none}
+  .one .sheet{font-size:8.5pt;line-height:1.25;margin:0}
+  .one .sheet th,.one .sheet td{padding:.8px 5px}
+  .paper{display:flex;align-items:center;justify-content:flex-end;gap:10px;margin-top:8px;font-size:9pt;line-height:1.45;text-align:right;break-inside:avoid}
+  .paper p{margin:0}
+  .paper .qr{width:19mm;height:19mm;flex:none}
+  main{max-width:none;padding:0 3px 0 0}
   body{font-size:10.5pt;line-height:1.5}
   h1{font-size:14pt;margin:0 0 8px}
   .sheet{font-size:9.5pt}
