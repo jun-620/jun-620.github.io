@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>初対面で仲良くなるゲーム8つ｜気まずい最初の5分から順番に</title>
+<meta name="description" content="初対面の人と仲良くなれるゲームを8つ、やる順番に並べました。最初の5分は名前と声出し、少しほぐれたら共通点さがし、話がはずんできたら感覚のちがいで笑う遊び。初対面では避けたい遊びと、歓迎会・合コン・新学期の組み合わせも。">
+<link rel="canonical" href="https://jun-620.github.io/iisen/first-meeting-games.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="初対面で仲良くなるゲーム8つ｜気まずい最初の5分から順番に">
+<meta property="og:description" content="初対面の人と仲良くなれるゲームを8つ、やる順番に並べました。最初の5分は名前と声出し、少しほぐれたら共通点さがし、話がはずんできたら感覚のちがいで笑う遊び。初対面では避けたい遊びと、歓迎会・合コン・新学期の組み合わせも。">
+<meta property="og:url" content="https://jun-620.github.io/iisen/first-meeting-games.html">
+<meta property="og:image" content="https://jun-620.github.io/iisen/img/revealed.jpg">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="img/icon.png">
+<link rel="apple-touch-icon" href="img/icon.png">
+<style>
+  /* 見た目の決まりは projects/sense-game/design.md の「5. Google 向けの紹介ページ」 */
+  :root {
+    color-scheme: light;
+    --shu: #C8361F;       /* 朱。アイコンの地。上の帯だけ */
+    --wood: #ECD6B0;      /* 白木の地 */
+    --grain: #E3C99E;     /* 木目 */
+    --rim: #D2B07E;       /* はめ込んだ板の木の縁 */
+    --dent: #DDBA88;      /* くぼみ */
+    --ink: #2E2116;       /* 文字 */
+    --sub: #5B4630;       /* 小さい文字 */
+    --choco: #4A2C14;     /* いちばんのボタン */
+    --choco-edge: #24140A;
+    --groove: #5B3818;    /* 溝 */
+    --flag: #F4B400;      /* 山吹。正解の旗だけ */
+    --flag-edge: #2A1C10;
+    --star: #B8892B;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    color: var(--ink);
+    background-color: var(--wood);
+    background-image:
+      repeating-linear-gradient(90deg, transparent 0 22px, var(--grain) 22px 24px, transparent 24px 41px, rgba(227,201,158,.55) 41px 42px, transparent 42px 57px);
+    font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", "Meiryo", sans-serif;
+    font-size: 17px;
+    line-height: 1.85;
+    overflow-wrap: anywhere;
+  }
+  a { color: var(--ink); text-underline-offset: 4px; }
+  img { display: block; max-width: 100%; height: auto; }
+
+  /* 上の朱の帯 */
+  .band { background: var(--shu); color: #fff; }
+  .band .in { max-width: 46rem; margin: 0 auto; padding: 12px 16px; display: flex; align-items: center; gap: 12px; }
+  .band img { width: 40px; height: 40px; border-radius: 10px; }
+  .band b { font-size: 1.15rem; font-weight: 700; letter-spacing: .06em; }
+
+  main { max-width: 46rem; margin: 0 auto; padding: 24px 16px 40px; }
+
+  /* はめ込んだ白い板(読む物) */
+  .board {
+    background: #fff;
+    border: 6px solid var(--rim);
+    border-radius: 22px;
+    box-shadow: inset 0 3px 0 rgba(0,0,0,.06);
+    padding: 24px 20px;
+  }
+
+  h1 { font-size: 1.85rem; line-height: 1.35; font-weight: 700; margin: 0 0 14px; letter-spacing: .02em; }
+  h1 .em { color: var(--shu); }
+  h1 .ph { display: inline-block; }
+  .lead { margin: 0 0 20px; }
+
+  /* いちばんのボタン(押せる物は浮かせる) */
+  .cta {
+    display: flex; align-items: center; justify-content: center;
+    min-height: 60px; padding: 12px 20px;
+    background: var(--choco); color: #fff; text-decoration: none;
+    font-size: 1.3rem; font-weight: 700; letter-spacing: .04em;
+    border-radius: 16px; box-shadow: 0 6px 0 var(--choco-edge);
+  }
+  .cta:active { transform: translateY(4px); box-shadow: 0 2px 0 var(--choco-edge); }
+  .note { font-size: .88rem; color: var(--sub); margin: 14px 0 0; }
+
+  h2 { font-size: 1.45rem; line-height: 1.4; font-weight: 700; margin: 48px 0 16px; }
+
+  /* よくある質問 */
+  dl { margin: 0; }
+  dt { font-weight: 700; font-size: 1.05rem; margin: 18px 0 2px; }
+  dt:first-child { margin-top: 0; }
+  dd { margin: 0; }
+
+  .again { margin-top: 40px; }
+  footer { max-width: 46rem; margin: 0 auto; padding: 8px 16px 48px; font-size: .9rem; color: var(--sub); }
+  footer a { color: var(--sub); margin-right: 16px; display: inline-block; min-height: 44px; line-height: 44px; }
+
+  @media (max-width: 420px) {
+    h1 { font-size: 1.5rem; }
+    .board { padding: 20px 16px; }
+  }
+
+  /* ここから下は、このページだけ */
+  h1.top { margin-top: 8px; }
+  .like { display: block; font-size: 1rem; font-weight: 400; color: var(--sub); }
+  .pick { list-style: none; margin: -8px 0; padding: 0; }
+  .grp { margin: 0 0 14px; font-weight: 700; }
+  .grp.next { margin-top: 32px; }
+  .pick a { display: block; padding: 10px 0; text-decoration: none; }
+  .pick b { font-size: 1.2rem; text-decoration: underline; text-decoration-thickness: 2px; }
+  .pick .meta { display: block; font-size: .92rem; }
+  .game { scroll-margin-top: 16px; }
+  .game p { margin: 0 0 10px; }
+  .game .cta { margin-top: 20px; }
+  .game .note { margin: 14px 0 0; }
+  h3 { font-size: 1.25rem; margin: 32px 0 6px; }
+  .plain { margin: 0; padding-left: 1.3em; }
+  .shots { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; max-width: 440px; margin: 18px auto; }
+  .shots img { border-radius: 18px; border: 4px solid var(--rim); }
+  .game .cap { margin: -6px 0 18px; text-align: center; }
+  .legal { margin-top: 40px; }
+</style>
+</head>
+<body>
+<header class="band">
+  <div class="in">
+    <img src="img/icon.png" alt="" width="40" height="40">
+    <b>いいセン</b>
+  </div>
+</header>
+
+<main>
+  <h1 class="top"><span class="ph">初対面で仲良くなる</span><span class="ph">ゲーム8つ、</span><span class="ph"><span class="em">最初の5分</span>から順番に</span></h1>
+  <p class="lead">初対面で困るのは、何で遊ぶかより「何から始めるか」です。いきなり盛り上がる遊びを出すと、かえって固まることもあります。ここでは8つのゲームを、やる順番に並べました。</p>
+
+  <nav class="board" aria-label="場のほぐれ具合で選ぶ">
+    <p class="grp">最初の5分</p>
+    <ul class="pick">
+      <li><a href="#namae"><b>名前つなぎ</b><span class="meta">4〜8人・3分くらい</span></a></li>
+      <li><a href="#tanjobi"><b>だまって誕生日順</b><span class="meta">5人から・3分くらい</span></a></li>
+    </ul>
+    <p class="grp next">少しほぐれたら</p>
+    <ul class="pick">
+      <li><a href="#kyotsu"><b>共通点さがし</b><span class="meta">2〜5人の組で・3分くらい</span></a></li>
+      <li><a href="#sorou"><b>そろえてゲーム</b><span class="meta">2人から・1回10秒</span></a></li>
+      <li><a href="#uso"><b>2つのホントと1つのウソ</b><span class="meta">3人から・1人2分くらい</span></a></li>
+    </ul>
+    <p class="grp next">話がはずんできたら</p>
+    <ul class="pick">
+      <li><a href="#tatoe"><b>1〜10でたとえるゲーム</b><span class="meta">3人から・1回1分</span></a></li>
+      <li><a href="#wolf"><b>ワードウルフ</b><span class="meta">3人から・5分くらい・スマホ</span></a></li>
+      <li><a href="#iisen"><b>いいセン(当サイトのアプリ)</b><span class="meta">3〜8人・1周5〜20分くらい・iPhone 1台</span></a></li>
+    </ul>
+  </nav>
+
+  <h2>初対面で外さない選び方</h2>
+  <ul class="plain">
+    <li><b>体に触らない。</b> 手をつなぐ遊びは、苦手な人がいても言い出しにくいものです</li>
+    <li><b>1人だけ恥をかかせない。</b> 負けた人に何かをさせる遊びは、仲良くなってからにします</li>
+    <li><b>秘密を聞き出さない。</b> 答える中身を自分で選べる遊びなら、話したくないことは話さずに済みます</li>
+  </ul>
+
+  <h2>最初の5分: 名前を覚える、声を出す</h2>
+
+  <section class="game" id="namae">
+    <h3>名前つなぎ</h3>
+    <p>1人目が「カレーが好きな田中です」と言います。2人目は「カレーが好きな田中さんの隣の、猫が好きな佐藤です」と、前の人をつなげて言います。最後の人まで続けます。</p>
+    <p><b>初対面に向く理由:</b> 名前を何度も聞くので、自然に覚えられます。忘れたら、まわりが教えてあげてください。そこで最初の会話が生まれます。</p>
+  </section>
+
+  <section class="game" id="tanjobi">
+    <h3>だまって誕生日順</h3>
+    <p>声を出さずに、身ぶりだけで誕生日の早い順に並びます。並び終わったら、端から順に誕生日を言って答え合わせをします。年は言わず、月と日だけにします。</p>
+    <p><b>初対面に向く理由:</b> 話さなくていいので、会話が苦手な人も入れます。答え合わせで「近い!」という声が出ます。</p>
+  </section>
+
+  <h2>少しほぐれたら: 共通点を探す</h2>
+
+  <section class="game" id="kyotsu">
+    <h3>共通点さがし</h3>
+    <p>2〜5人の組を作り、3分で全員の共通点をできるだけ多く見つけます。「全員、朝はパン」「全員、虫が苦手」のようなものです。「全員、人間」のように見れば分かるものは数えません。</p>
+    <p><b>初対面に向く理由:</b> 探すために質問し合うので、話題を考えなくても会話が続きます。</p>
+  </section>
+
+  <section class="game" id="sorou">
+    <h3>そろえてゲーム</h3>
+    <p>「赤いくだものといえば?」のようにお題を1つ決め、「せーの」で同時に答えます。全員の答えがそろったら成功です。お題は<a href="ishin-denshin-odai.html">以心伝心ゲームのお題60</a>から選べます。</p>
+    <p><b>初対面に向く理由:</b> 勝ち負けがなく、全員が味方です。相手のことを知らなくても遊べます。</p>
+  </section>
+
+  <section class="game" id="uso">
+    <h3>2つのホントと1つのウソ</h3>
+    <p>1人が自分の話を3つ言います。本当の話が2つ、ウソが1つ。ほかの人は質問をして、どれがウソかを当てます。</p>
+    <p><b>初対面に向く理由:</b> 自己紹介の代わりになります。何を話すかは自分で決められるので、話したくないことは出さなくて済みます。</p>
+  </section>
+
+  <h2>話がはずんできたら: 感覚のちがいで笑う</h2>
+
+  <section class="game" id="tatoe">
+    <h3>1〜10でたとえるゲーム</h3>
+    <p>「からい食べもの」のようにテーマを決めます。1人が1〜10の数字を心の中で決め、その強さに合うものを1つ言います。ほかの人は、数字がいくつかを予想します。近かった人の勝ちです。</p>
+    <p><b>初対面に向く理由:</b> 「カレーは5でしょ」「いや、8」と言い合えます。感じ方の話なので、どちらも間違いになりません。</p>
+  </section>
+
+  <section class="game" id="wolf">
+    <h3>ワードウルフ</h3>
+    <p>1人だけに、少し違う言葉が配られます(ほかの人は「うどん」、1人は「そば」など)。誰が違うのか分からないまま、その言葉について話し、最後に多数決で当てます。言葉を配ってくれる無料のアプリやサイトがいくつもあります。</p>
+    <p><b>初対面に向く理由:</b> 話すことが決まっているので、沈黙になりにくい遊びです。疑い合うので、少し打ち解けてからが向いています。</p>
+  </section>
+
+  <section class="game" id="iisen">
+    <h3>いいセン</h3>
+    <div class="board">
+      <p class="first">上の「1〜10でたとえるゲーム」を、数字ではなく線の上で遊ぶ形にした、当サイトの iPhone アプリです。線の両はしに「あまい」と「しょっぱい」。正解の位置を知っている出題役が「みたらしだんご」とひとこと言い、ほかの人は「ここかな」と思う所に印を置きます。最後に一斉にめくります。</p>
+      <div class="shots">
+        <img src="img/place.jpg" alt="印を置く画面。緑の3番の印が線の真ん中あたりに置かれている" width="540" height="1174" loading="lazy">
+        <img src="img/revealed.jpg" alt="めくった画面。正解の旗のまわりに5人の印が並び、一番近いのはおばあちゃん" width="540" height="1174" loading="lazy">
+      </div>
+      <p class="note cap">左は印を置く画面、右は別のお題で一斉にめくった画面です。</p>
+      <p><b>初対面に向く理由:</b> 話すのは、ひとことのヒントだけ。めくったあとに「なんでそこ?」と自然に話が始まります。1周すると「一番伝わる2人」が出ます。</p>
+      <p><b>向かないとき:</b> 2人だけのとき、9人以上のとき、離れて遊ぶとき、Android しかないとき(iPhone 用、iOS 18 以降)。</p>
+      <a class="cta" href="https://apps.apple.com/jp/app/apple-store/id6842848343?pt=129674553&amp;ct=web-hatsu&amp;mt=8">App Store で見る(無料)</a>
+      <p class="note">広告が出ます。広告を消す買い切りもあります。<a href="./">いいセンの遊び方をもっと見る</a></p>
+    </div>
+  </section>
+
+  <h2>初対面では避けたい遊び</h2>
+  <ul class="plain">
+    <li><b>「この中でいちばん〇〇な人」を指さす遊び。</b> 見た目の話になりやすく、選ばれた人が傷つくことがあります</li>
+    <li><b>罰ゲームつきの遊び、お酒を飲ませる遊び。</b> 断りにくい人がいます</li>
+    <li><b>恋愛や過去の打ち明け話。</b> 答えたくない人が困ります</li>
+    <li><b>ルールの説明が長い遊び。</b> 説明のあいだに、場が冷めます</li>
+  </ul>
+
+  <h2>場面別の組み合わせ</h2>
+  <h3>歓迎会・懇親会</h3>
+  <p>名前つなぎ → 共通点さがし → 2つのホントと1つのウソ。人数が多いときは、4〜6人ずつのテーブルに分けます。</p>
+  <h3>合コン・ダブルデート</h3>
+  <p>そろえてゲーム → 1〜10でたとえるゲーム → いいセン。席に座ったまま遊べるものだけにしました。</p>
+  <h3>新学期・サークル</h3>
+  <p>だまって誕生日順 → 共通点さがし → ワードウルフ。最初に立って動くと、声が出やすくなります。</p>
+
+  <h2>よくある質問</h2>
+  <dl>
+    <dt>2人だけのときは?</dt>
+    <dd>共通点さがしと、そろえてゲームが向いています。</dd>
+    <dt>10人以上の大人数では?</dt>
+    <dd>だまって誕生日順は、全員で一度に遊べます。ほかは4〜6人の組に分けると、話さない人が出にくくなります。</dd>
+    <dt>道具がまったくないときは?</dt>
+    <dd>ワードウルフといいセン以外の6つは、道具なしで遊べます。</dd>
+    <dt>3人のときは?</dt>
+    <dd><a href="3-player-games.html">3人で遊べるゲーム8つ</a>にまとめています。</dd>
+  </dl>
+
+  <p class="note legal">人数と時間は目安です。遊び方は、よく知られているものをもとに初対面向けにまとめました。</p>
+</main>
+
+<footer>
+  <a href="./">いいセン</a><a href="ito-like-games.html">ito みたいなゲーム6つ</a><a href="word-wolf-like-games.html">ワードウルフみたいなゲーム5つ</a><a href="3-player-games.html">3人で遊べるゲーム8つ</a><a href="ishin-denshin-odai.html">以心伝心ゲームのお題60</a><a href="support.html">サポート</a><a href="privacy.html">プライバシーポリシー</a>
+  <div>運営: jun620</div>
+</footer>
+</body>
+</html>
